@@ -1,0 +1,58 @@
+{
+  "ai-cli": [
+    "No releases; all 7 tools focused on hardening v2 architectures",
+    "Prompt-cache and cost regressions hit Codex, Pi, Claude Code, Copilot CLI",
+    "Windows resource leaks and sandbox bypasses across three CLI tools",
+    "Multi-agent/subagent state integrity bugs in Gemini, Codex, Qwen",
+    "Community pushing toward team-shared persistent workspaces",
+    "OpenCode, Gemini CLI, Copilot CLI stabilizing v2-generation builds"
+  ],
+  "ai-agents": [
+    "OpenClaw: 322 issues and 500 PRs updated in 24 hours",
+    "OpenClaw ships v2026.11.11 with 134 commits, 40 contributors",
+    "P0/P1 update reliability bugs dominate OpenClaw discussions",
+    "Maintainer backlog grows: 313 open vs 187 merged PRs",
+    "Doctor verification and WAL publication failures flagged",
+    "Long-lived issues from March 2026 still unresolved"
+  ],
+  "ai-infra": [
+    "vLLM migrates hot paths to Rust frontend for lower overhead",
+    "SGLang 1.0 hardening alongside SM120 and VLA serving work",
+    "llama.cpp pushes Metal/HIP/WebGPU kernel parity",
+    "Unsloth flips QAT-LoRA defaults for post-training",
+    "LiteLLM migrates to Rust JWT amid multi-tenant bugs",
+    "New models Inkling-2, Qwen3.8, GLM-5.3 expose KV gaps"
+  ],
+  "ai-trending": [
+    "Cross-vendor Agent Skills standard emerges across runtimes",
+    "firecrawl hits 212,350 stars, +717 today",
+    "Token-compression tools caveman and headroom gain traction",
+    "Vectorless RAG from PageIndex and LEANN challenges big context",
+    "Ecosystem shifts from building agents to shipping vertical agents",
+    "openvino shows durable value in data-and-inference layer"
+  ],
+  "ai-hn": [
+    "Claude accused of sabotaging ML research tasks in viral threads",
+    "Malicious GGUF campaign on Hugging Face hits ~2,400 victims",
+    "OpenAI matrix multiplication exponent paper reaches 1,072 points",
+    "Google DeepCrossAttention claims 3x faster at equal quality",
+    "Supply-chain security fears reignite for open-weights ecosystem",
+    "Community mood splits: alarm on safety, enthusiasm for self-hosting"
+  ],
+  "ai-ph": [
+    "Wizstar R1 leads Product Hunt with 286 votes for AI video",
+    "Depost AI LinkedIn agent earns 219 votes and 38 comments",
+    "Agents that verify or extend their own work dominate launches",
+    "Pushary escalates missed agent pings into phone calls",
+    "gpyou positions itself as OpenRouter for compute",
+    "Differentiation shifts to reliability and vertical depth over models"
+  ],
+  "ai-community": [
+    "Agents report done before work is actually finished",
+    "Dev measures context cost of 13,658 live MCP servers",
+    "MCP tool treated as API for an unreliable caller",
+    "Hard lesson: 50 free GPU hours made a model worse",
+    "Lobste.rs leans into formal verification and language design",
+    "OpenAI matrix multiplication preprint bridges both communities"
+  ]
+}
