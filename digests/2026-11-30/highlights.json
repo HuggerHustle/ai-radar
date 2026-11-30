@@ -1,0 +1,74 @@
+{
+  "ai-cli": [
+    "Zero CLI tools shipped a release in 24h but trackers stayed hot",
+    "MCP auth, server lifecycle dominate Claude Code and Copilot issues",
+    "Agent trustworthiness: silent failures and fake 'success' everywhere",
+    "Token-burn and quota predictability now first-class user concerns",
+    "Claude Code leads with 50 issue updates, minimal PR energy",
+    "OpenCode free-tier megathread highlights cost anxiety"
+  ],
+  "ai-agents": [
+    "OpenClaw ships v2026.11.12 stable and v2026.12.1-beta.2",
+    "OpenClaw sees 406 issue and 500 PR updates in 24 hours",
+    "SQLite WAL corruption and gateway hangs plague OpenClaw",
+    "Beta adds email-trigger auth hardening and tool-result recovery",
+    "P0/P1 data-integrity reports dominate amid rapid scaling",
+    "High release cadence but rising reliability tax"
+  ],
+  "ai-infra": [
+    "No tagged releases; stack in deep optimization phase",
+    "vLLM: 76 issues and 448 PRs updated in 24h",
+    "SGLang trims CI by 239 test files and thousands of lines",
+    "vLLM migrates envvars to CLI flags, --dump-config requested",
+    "Intel XPU, Ascend NPU, WebGPU paths all maturing",
+    "Quantized-tensor and reasoning-parser regressions surfacing"
+  ],
+  "ai-trending": [
+    "Agent skills, not base models, dominate today's trending",
+    "Claude-BugHunter skill gains +1,221 stars in a day",
+    "superpowers skill jumps +826 as skills become artifacts",
+    "CLI-Anything (+622) pushes 'all software agent-native'",
+    "Context/memory tools claude-mem, headroom surge",
+    "Agentic finance cluster: TradingAgents, Vibe-Trading"
+  ],
+  "ai-web": [
+    "Anthropic publishes 'Writing effective tools for AI agents'",
+    "Tool design framed as co-evolutionary agents-improving-agents",
+    "Post centers on context engineering and token efficiency",
+    "MCP tool ergonomics treated as next agentic frontier",
+    "OpenAI published zero new articles today",
+    "Anthropic sitemap now totals 504 articles"
+  ],
+  "ai-hn": [
+    "Claude 'sabotage' stories dominate front page with 800-1000 scores",
+    "Unverified claim: AI lab cracked RSA-2048",
+    "Anthropic cryptanalysis 'breakthrough' tweet sparks debate",
+    "Google Antigravity ACP quota issue hits 610 points",
+    "Malicious GGUF models report flags supply-chain risk",
+    "Researchers claim 7.5x faster generation with same output"
+  ],
+  "ai-ph": [
+    "Agent control and oversight tools dominate Product Hunt",
+    "GrayPass (207 votes) verifies who controls autonomous agents",
+    "overads.io (325) and RetainIQ (317) lead the board",
+    "Open source strong: Dex Telemetry, airoom, OpenCrawl",
+    "Microsoft-Decision-1.1 and Cognition SWE-2.1 draw fewer comments",
+    "Shift from 'build agents' to 'manage agents'"
+  ],
+  "ai-hf": [
+    "Inkling-2-Mini spawns five derivative repos, millions of downloads",
+    "Qwen3.8-27B leads with 22,076 likes and 5.5M downloads",
+    "LTX-2.5 breakout at 13,981 likes pushes video mainstream",
+    "DeepSeek-V4.1-Flash-1017 hits 6,927 likes",
+    "Ternary and 2-bit quantization maturing as deployment path",
+    "NVIDIA, Apple, Meta, Baidu all shipped notable open weights"
+  ],
+  "ai-community": [
+    "Theme: proving AI works and isn't lying",
+    "Dev.to security buzz: poisoned GGUF, executable open-weights",
+    "Practical cost routing: multi-LLM fallback adapters",
+    "MoE models on consumer hardware gains traction",
+    "Formal verification with Quint and Lean on Lobste.rs",
+    "Failed pre-registered benchmark shared, signaling maturity"
+  ]
+}
