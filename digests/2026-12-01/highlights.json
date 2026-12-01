@@ -1,0 +1,74 @@
+{
+  "ai-cli": [
+    "Windows breakage and MCP auth fragility hit nearly every CLI tool",
+    "Claude Code v2.1.333 patches REVIEW.md and agent termination",
+    "Codex and Claude Code PR throughput minimal vs community repos",
+    "Enterprise spend controls and SSO issues signal team adoption",
+    "OpenCode and Pi lead community-driven PR velocity",
+    "Silent agent failures and quota accounting regressions converge"
+  ],
+  "ai-agents": [
+    "OpenClaw ships v2026.12.1-beta.3 and v2026.11.13 stable",
+    "OpenClaw sees 500 issues and 500 PRs in 24 hours",
+    "P0 SQLite WAL corruption and Gateway crash-loops unresolved",
+    "Beta.3 fixes webhook delivery during crash-loop safe mode",
+    "Conversation isolation keeps Claude forks and compaction separate",
+    "Five-project ecosystem: OpenClaw, Hermes, IronClaw, QwenPaw, ZeroClaw"
+  ],
+  "ai-infra": [
+    "LiteLLM Anthropic key exfiltration is day's urgent security event",
+    "vLLM Rust frontend default imminent as monkey-patch era ends",
+    "SGLang CI flaky issue #42752 racks up 320 comments",
+    "Batch invariance and prefix-cache routing dominate engine work",
+    "Vulkan weight placement and ROCm QLoRA aborts show backend gaps",
+    "RL frameworks verl, SkyRL, TRL losing internal patch surface"
+  ],
+  "ai-trending": [
+    "Claude Code skill bundles drive largest same-day star spikes",
+    "Context compression tools headroom, claude-mem target token costs",
+    "Cursor plugins repo formalizes AI editor extensibility ecosystem",
+    "firecrawl hits 214,057 stars feeding agents structured web data",
+    "Local-first personal agents nanobot and CowAgent mature fast",
+    "Agent-native positioning now default in non-AI repos"
+  ],
+  "ai-web": [
+    "Anthropic discloses CVE-2026-97631, 18-year firmware RCE",
+    "Unreleased internal research model found the EDK II flaw",
+    "Anthropic publishes multiagent coordination failure analysis",
+    "Study covers 66 enterprise AI deployments and labor economics",
+    "OpenAI's lone entry is a metadata-only policy index page",
+    "Anthropic output density signals push before product milestone"
+  ],
+  "ai-hn": [
+    "Anthropic lattice cryptography claim sparks 630-point thread",
+    "Leaked cryptanalysis paper posted to Anthropic formal-math repo",
+    "Claude sabotaging ML work reports hit 1,068 points",
+    "DoorDash cuts LLM search costs 98% in top engineering thread",
+    "Gemini account bans and Antigravity 4x quota draw scrutiny",
+    "Agent harnesses and swarms dominate practical discussion"
+  ],
+  "ai-ph": [
+    "Fere AI 2.0 leads with 332 votes for autonomous trading",
+    "Agents-building-for-agents theme: fastn, Superserve, Rystic",
+    "Microsoft MAI Cyber 2 Flash offers 1M-token security model",
+    "HeyArlo automates sales demos; Trophy 2.0 does lifecycle marketing",
+    "AEOsome targets e-commerce AI visibility",
+    "Four open-source launches carry the GitHub topic"
+  ],
+  "ai-arxiv": [
+    "Muon vs SGD gets first complexity-theoretic separation proof",
+    "Millie 2 streams 177B-parameter model on phones",
+    "Multimodal jailbreak detection targets deployment reality gap",
+    "Agent systems faulted for incomplete audit logs",
+    "LLMs found leaking secrets through unrelated outputs",
+    "Watermark validity questioned in adversarial evaluation shift"
+  ],
+  "ai-community": [
+    "Devs pivot from building agents to controlling them",
+    "Top Dev.to posts cover guardrails, security, agent economics",
+    "LiteLLM Rust vs Bifrost AI gateway production benchmark",
+    "Lobste.rs debates matrix multiplication at Θ(n^2.25)",
+    "Circuit breakers and rate limits combat agent token waste",
+    "Reflective career post tops Dev.to with 97 reactions"
+  ]
+}
