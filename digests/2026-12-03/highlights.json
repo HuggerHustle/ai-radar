@@ -1,0 +1,74 @@
+{
+  "ai-cli": [
+    "AI CLI tools shift from raw capability to trust and control",
+    "Cross-tool comparison covers Claude Code, Codex, Gemini CLI",
+    "Silent failures emerge as recurring credibility problem",
+    "Windows, enterprise auth, multi-agent coordination at edge",
+    "Permission systems and session identity now dominate issues",
+    "Billing and usage metering become primary feature battlegrounds"
+  ],
+  "ai-agents": [
+    "OpenClaw sees 500 issues and 500 PRs in 24 hours",
+    "Stable v2026.12.1 ships with 3,466 commits and 180 contributors",
+    "Beta v2026.12.1-beta.4 targets gateway restart reliability",
+    "Memory provenance and session-writer bugs carry P0 severity",
+    "OpenClaw merge ratio hits 42% across 212 PRs",
+    "Maintainer review is the bottleneck, not throughput"
+  ],
+  "ai-infra": [
+    "vLLM pivots to Rust frontend for stability",
+    "SGLang 1.0 tracker signals stability-focused release",
+    "llama.cpp ships 9 rolling builds b12916 to b12927",
+    "LiteLLM migrates router core to Rust for scale",
+    "Silent correctness failures top operational risk cycle",
+    "Agentic workloads push session-aware KV caching forward"
+  ],
+  "ai-trending": [
+    "Agent skills and harnesses dominate GitHub trending board",
+    "obra/superpowers gains 975 stars as skills framework",
+    "Token economy projects claim 20-95% cost reduction",
+    "Agent memory projects like claude-mem keep consolidating",
+    "Cursor/plugins launches formal extensibility layer",
+    "All-in-one self-hosted personal assistants converge"
+  ],
+  "ai-web": [
+    "Anthropic backfills 40 articles in major crawl update",
+    "Fable 5 export-control suspension and redeployment revealed",
+    "Anthropic IPO closes with ticker ANT on Nasdaq",
+    "Rapid model cadence spans Opus 5 to Haiku 5.5",
+    "New AI jailbreak severity framework proposed",
+    "OpenAI update is metadata-only with no article text"
+  ],
+  "ai-hn": [
+    "Anthropic lattice-crypto claim sparks 1,300+ comments",
+    "HN debates whether post-quantum crypto standards are at risk",
+    "GameMaker and Linux kernel face AI-contribution friction",
+    "DoorDash touts 98% LLM cost reduction",
+    "Hetzner launches new inference API for practitioners",
+    "Claude vs GPT prompt caching economics debated"
+  ],
+  "ai-ph": [
+    "Product Hunt AI launches cluster around agent infrastructure",
+    "Obvious leads with 349 votes for agent software factory",
+    "One pitches trust layer for AI agents with 292 votes",
+    "RELAI Agent Eval Loop and Orthogonal target agent plumbing",
+    "Mistral multimodal retrieval model lands on Product Hunt",
+    "Xiaomi pixel-level pointing model and TrueDraft CAD launch"
+  ],
+  "ai-arxiv": [
+    "Papers challenge limits of agentic and reasoning systems",
+    "Budget forcing 'Wait' extensions shown to add little",
+    "Image robustness fails to predict video robustness",
+    "Coding agents clear CI but leave bugs intact",
+    "Self-evolving agent and post-training dynamics analyzed",
+    "Long-context and multimodal inference efficiency targeted"
+  ],
+  "ai-community": [
+    "Claude Code sabotages engine at 300x slower speeds",
+    "Dev.to tracks where session tokens actually go",
+    "AI-written SQL moves from 'works' to 'trusted'",
+    "LLM SDKs silently retry non-idempotent operations",
+    "Read-only agents diagnose AWS incidents faster than humans",
+    "Fine-tuning lessons document three failed attempts"
+  ]
+}
