@@ -1,0 +1,74 @@
+{
+  "ai-cli": [
+    "Every major AI CLI shipped releases in last 24h",
+    "Codex pushed ten alpha tags in a single day",
+    "Rate-limit accounting opacity irks all vendors",
+    "MCP session and OAuth lifecycle still fragile",
+    "Agent orchestration misreports success or hangs",
+    "Community builds token-attribution CLIs to fill gaps"
+  ],
+  "ai-agents": [
+    "OpenClaw saw 500 issues and 500 PRs in 24h",
+    "v2026.12.2 fixes in-place updates on tight disks",
+    "43% PR merge rate but critical bugs still open",
+    "P0 Gateway OOM and SQLite corruption unresolved",
+    "Subagent message loss bugs lack fix PRs",
+    "Hermes, IronClaw, QwenPaw, ZeroClaw round out ecosystem"
+  ],
+  "ai-infra": [
+    "No new releases; teams in stability hardening phase",
+    "SGLang 1.0 and vLLM 0.28/0.29 lineages maturing",
+    "vLLM Rust frontend signals architectural boundary shift",
+    "LiteLLM MCP auto-execution bug flagged as risk",
+    "Qwen4 lands in llama.cpp same-day; Molmo3 in Ollama",
+    "ROCm, XPU, Ascend, SM120, GB10 hardware work active"
+  ],
+  "ai-trending": [
+    "Claude-BugHunter tops trending with +1,418 stars",
+    "obra/superpowers agent skills framework gains +906",
+    "Firecrawl hits 216k stars as agent retrieval plumbing",
+    "PageIndex pushes vectorless reasoning-based RAG",
+    "LEANN claims 97% storage savings for retrieval",
+    "Agentic verticals multiply in finance, career, video"
+  ],
+  "ai-web": [
+    "Anthropic published five items spanning policy to security",
+    "Amazon, Apple, Google, OpenAI back post-quantum crypto",
+    "Anthropic uses honeytokens to contain AI agents",
+    "LLMs find logic bugs without general-purpose oracles",
+    "OpenAI items arrived metadata-only, limiting analysis",
+    "Salesforce partnership expansion hinted in OpenAI slug"
+  ],
+  "ai-hn": [
+    "DeepSeek restricting open-source releases sparks debate",
+    "MiniMax-M4 open-weight multimodal MoE hits 319 points",
+    "Joint post-quantum cryptography statement draws attention",
+    "Goldman Sachs jobs report fuels AI job-loss anxiety",
+    "DeepMind uses agents to find quantum algorithms",
+    "pgvector migration and agent eBPF posts show tooling maturity"
+  ],
+  "ai-ph": [
+    "Wellows 2.0 leads with 371 votes on AI citations",
+    "Amazon Ergo open-weight coding model hits 400 tok/s",
+    "Landbase builds business data layer for AI agents",
+    "Thrivea disrupts hiring with free recruiting plus AI",
+    "Zapier's Next Gen Zaps lets agents build workflows",
+    "Agent infrastructure products tackle fleet access control"
+  ],
+  "ai-arxiv": [
+    "Bengio et al.: reward optimization favors undetected violations",
+    "Papers target gap between agent appearance and grounding",
+    "Multi-surface prompt injection and peer-note rule-breaking studied",
+    "Speculative decoding scheduling and Lipschitz estimation advance",
+    "LLM-as-judge methodology faces sharper scrutiny",
+    "Targeted weight edits challenge pretraining as remedy"
+  ],
+  "ai-community": [
+    "Claude Code session refused to relay prod approval",
+    "Devs debate trusting agent 'done' signals (16 comments)",
+    "80x token-bill spread across eleven browser approaches",
+    "Gemma 4 E2B benchmarked on integrated laptop GPUs",
+    "MCP grants 'phone book, not permission,' post argues",
+    "AI Slay the Spire engine tops Lobste.rs"
+  ]
+}
