@@ -1,0 +1,74 @@
+{
+  "ai-cli": [
+    "Codex ships nine alphas in 24 hours",
+    "Copilot CLI and Qwen Code in rapid release cycles",
+    "Claude Code at patch v2.1.337 on TUI cadence",
+    "Focus shifts to cost, permissions, and trust",
+    "Windows and enterprise friction a cross-tool tax",
+    "Community PR velocity lags issue volume"
+  ],
+  "ai-agents": [
+    "OpenClaw v2026.12.3 hardens plugin-install safety",
+    "500 issues and 500 PRs updated in 24 hours",
+    "P0 SQLite WAL corruption issues still open",
+    "Session-state wedging and gateway OOM crash-loops",
+    "Host-command escape fix via workspace git config",
+    "Strong triage: 224 issues closed, 326 PRs merged"
+  ],
+  "ai-infra": [
+    "Qwen4-35B-A3B launches across entire stack same day",
+    "qwen4exp architecture shows prompt-cache instability",
+    "SGLang ships v1.0.0 with stricter config validation",
+    "llama.cpp sees MLX panics and RDNA4 hangs",
+    "LiteLLM matures MCP/A2A agentic cost routes",
+    "vLLM RFC #25700 weighs envvar-to-config migration"
+  ],
+  "ai-trending": [
+    "Chrome DevTools MCP adds 158 stars today",
+    "Cursor plugins spec gains 279 stars on day one",
+    "openui generative UI standard hits 231 stars today",
+    "Token-cost tools push 'fewer tokens, same answers'",
+    "RAG shifts to graph and reasoning-based retrieval",
+    "Vertical trading agents like TradingAgents proliferate"
+  ],
+  "ai-web": [
+    "Anthropic ships Claude Science workbench for scientists",
+    "Jared Kaplan releases Anthropic pretraining loss curve",
+    "Joint post-quantum cryptography statement signed",
+    "Rare unified front with Google, Meta, OpenAI, Oracle",
+    "Anthropic posts 4 new articles; OpenAI publishes 0",
+    "Claude Science consolidates PubMed, Jupyter, R, clusters"
+  ],
+  "ai-hn": [
+    "OpenAI preprint claims smooth 4D Poincaré conjecture false",
+    "Exotic four-spheres detected via Khovanov homology",
+    "OpenAI reportedly missing revenue targets, capital crunch",
+    "Viral thread: did AI rediscover NSA-known ECC attack?",
+    "OpenAI said to warn researchers off crypto-breaking math",
+    "Bitcoin slides below $50k on quantum and AI fears"
+  ],
+  "ai-ph": [
+    "hiCreator leads Product Hunt with 512 votes",
+    "Rook for Agent Assurance lands 420 votes",
+    "CreateOS Sandbox OSS debuts at 305 votes",
+    "Microsoft MAI Realtime 1 speech-to-speech at $0.01/min",
+    "Agent memory and environment products cluster",
+    "Nearly half of 17 launches target agent tooling"
+  ],
+  "ai-arxiv": [
+    "New caching and distillation slash video world model training",
+    "Papers explore experiential and recursive self-improvement",
+    "Theoretical work questions recursive self-improvement speedups",
+    "Verifier-guided speculative decoding improves reliability",
+    "Watermarking found to undermine uncertainty quantification",
+    "Seven categories proposed for linear representation hypothesis"
+  ],
+  "ai-community": [
+    "Agents silently deleting data sparks reliability debate",
+    "Devs urged to judge agents by traces and pass^k",
+    "VS Code extension hijacks free chatbots as coding agents",
+    "Lean prompt habits and MCP tool descriptions trending",
+    "Running long-context models on constrained hardware",
+    "Lobste.rs digs into probabilistic programming and cybernetics"
+  ]
+}
