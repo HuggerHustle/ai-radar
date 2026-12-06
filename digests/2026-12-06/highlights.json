@@ -1,0 +1,66 @@
+{
+  "ai-cli": [
+    "AI CLI tools shift focus to reliability and safety",
+    "Claude Code hit by data-loss incidents",
+    "Silent model downgrades reported in Claude Code/OpenCode",
+    "Gemini CLI termination-reason dishonesty flagged",
+    "Windows still least stable for Codex and Copilot CLI",
+    "MCP integration is the biggest shared investment area"
+  ],
+  "ai-agents": [
+    "OpenClaw sees 443 issues and 500 PRs in one day",
+    "OpenClaw ships v2026.12.3 stable release",
+    "OpenClaw v2026.10.35 extended-stable LTS lands",
+    "npm install Control-UI update failure blocks releases",
+    "Google AI Ultra OAuth rejection is a P0 blocker",
+    "ARM64 Gateway memory crash-loops recur"
+  ],
+  "ai-infra": [
+    "Infra enters stability-consolidation phase, no big launches",
+    "Non-deterministic greedy decoding bugs hit multiple engines",
+    "Tensor-parallel MoE routing divergence reported",
+    "KV-cache key collisions surface across projects",
+    "Qwen4-family enablement spans SM86 to Metal in one day",
+    "llama.cpp ships incremental builds b13004-b13023"
+  ],
+  "ai-trending": [
+    "Strata gains +804 stars for consumer-hardware inference",
+    "Local-first inference now mainstream on laptops",
+    "awesome-design-md explodes to +1,600 stars",
+    "Generative UI emerges as distinct category via openui",
+    "MCP tooling spreads to Chrome DevTools and Figma",
+    "Token-efficiency proxies caveman and headroom trend"
+  ],
+  "ai-web": [
+    "Anthropic and OpenAI jointly disclose crypto weaknesses",
+    "Unreleased models found flaws in deployed cryptography",
+    "Labs urge migration to post-quantum cryptography",
+    "Coordinated disclosure loop includes the US government",
+    "Jared Kaplan responds to OpenAI pretraining-loss proposal",
+    "Anthropic shares its own pretraining loss curve"
+  ],
+  "ai-hn": [
+    "AI allegedly rediscovered an ECC attack NSA knew since 2015",
+    "Google rotated Chrome P-256 key before NSA warning",
+    "OpenAI preprint claims exotic four-spheres detected",
+    "DeepMind releases 28,000 Lean math formalizations",
+    "LessWrong critique: Anthropic not living up to ideals",
+    "Mistral coding agent and OpenAI MCP tools discussed"
+  ],
+  "ai-ph": [
+    "SoduWork tops chart with 399 votes for AI worker",
+    "Mozilla AI's Otari leads dev-infra with 321 votes",
+    "Agent memory layer Glen launches",
+    "Trotta Mail brings an agent-first inbox",
+    "Experiential Observability targets agent monitoring",
+    "Laravel Go and Laravel Rust double launch surprise"
+  ],
+  "ai-community": [
+    "Who owns the postmortem when an agent causes an incident?",
+    "Guardrails rot after context compaction, devs warn",
+    "Prompt injection reframed as a type error",
+    "1,428-run study: fake data broke agents, not injection",
+    "Lobste.rs explores property-based testing agents",
+    "AI ninja game tops Dev.to with 54 reactions"
+  ]
+}
