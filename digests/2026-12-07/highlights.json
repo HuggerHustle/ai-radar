@@ -1,0 +1,74 @@
+{
+  "ai-cli": [
+    "Ecosystem enters consolidation-and-hardening phase",
+    "Codex ships near-hourly Rust alphas",
+    "Claude Code, Copilot, OpenCode, Pi ship nothing",
+    "Community cost tracker PromptBill emerges",
+    "ACP and MCP Apps protocol standardization push",
+    "Runaway agents burning budget top complaint"
+  ],
+  "ai-agents": [
+    "OpenClaw: 500 issues and 500 PRs in 24h",
+    "v2026.12.4 ships restart-recovery safety fix",
+    "308 issues closed, 264 PRs merged",
+    "SQLite corruption and queue wedges are P0 risks",
+    "Auth-profile routing bugs persist in tracker",
+    "Session-state defects flagged as structural risk"
+  ],
+  "ai-infra": [
+    "No releases; ecosystem hardens reliability",
+    "KV-cache management is the key fault line",
+    "Blackwell SM100/SM120 support maturing",
+    "llama.cpp ships 10 builds b13030-b13041",
+    "LiteLLM Rust rewrite targets spend durability",
+    "vLLM leads with 500 PRs updated"
+  ],
+  "ai-trending": [
+    "RinDig/icm-architect debuts +2,723 stars",
+    "Local inference takeover: Strata, omlx, basalt",
+    "Strata +1,170 stars on day one",
+    "Token efficiency is now its own category",
+    "caveman and headroom fight context bloat",
+    "Agents embed into IDE workflows for 2027"
+  ],
+  "ai-web": [
+    "Anthropic closes IPO raising ~$93.5B",
+    "Trades on Nasdaq under ticker ANT at $83",
+    "1,127,000,000 Class A shares sold",
+    "OpenAI posts zero new articles today",
+    "Anthropic sitemap totals 512 articles",
+    "Shift to public entity changes disclosure cadence"
+  ],
+  "ai-hn": [
+    "Anthropic/OpenAI crypto statement tops HN at 1221",
+    "NSA weighing restrictions on AI cryptography",
+    "Claim: AI rediscovered NSA-known ECC attack",
+    "Tencent HY-Math hits 791 points",
+    "Community split on discovery vs security ethics",
+    "OpenAI revenue targets draw skepticism"
+  ],
+  "ai-ph": [
+    "Agent-era infrastructure dominates launches",
+    "ROOTKey MCP adds user-controlled permissions",
+    "Post-quantum security cluster emerges",
+    "Notion ships native Notetaker",
+    "Wispr Flow releases 10x-larger speech model",
+    "Personae works around multi-account Claude limits"
+  ],
+  "ai-hf": [
+    "Qwen4-35B-A3B tops Hub with 5,887 likes",
+    "Qwen4 derivatives fill a third of trending",
+    "LTX-2.5 breaks out with 14,483 likes",
+    "Qwen3.8-27B holds 21,082 likes, 4.3M downloads",
+    "Low-bit quant experiments: ternary, 2-bit, GSQ-RCO",
+    "Uncensored/abliterated variants stay in demand"
+  ],
+  "ai-community": [
+    "Agentic reliability is today's sober theme",
+    "Dropped rows and phantom commits top Dev.to",
+    "16 AI agents wanted receipts on small claims",
+    "Prompt injection framed as near-certainty",
+    "Lobste.rs: kernel-level inference performance",
+    "Slay the Spire engine nears top-level play"
+  ]
+}
