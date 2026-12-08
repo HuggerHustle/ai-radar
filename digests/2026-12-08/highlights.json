@@ -1,0 +1,74 @@
+{
+  "ai-cli": [
+    "Claude Code v2.1.339 ships with Haiku 5.5 support",
+    "AI CLI tools fight quota opacity and Windows bugs",
+    "Gemini CLI, Pi, Qwen Code push niche differentiators",
+    "Cross-tool report: reliability now beats raw capability",
+    "Top issue #18435 hits 274 comments and 1166 upvotes",
+    "Enterprise auth and session trust dominate complaints"
+  ],
+  "ai-agents": [
+    "OpenClaw logs 500 issues and 500 PRs in 24h",
+    "OpenClaw beta v2026.12.6-beta.2 survives restarts",
+    "P0/P1 crash-loop and data-loss labels flood OpenClaw",
+    "Resumed agent work stays in requester's access scope",
+    "PR throughput healthy: 262 merged vs 238 open",
+    "Hermes, IronClaw, QwenPaw, ZeroClaw round out digest"
+  ],
+  "ai-infra": [
+    "Silent wrong output bugs surface across AI stack",
+    "KV-cache lifecycle reworks hit vLLM, SGLang, Ollama",
+    "Qwen4, Nemotron 3.5, DeepSeek V4.1 land faster than tests",
+    "AMD gfx950 and Apple MLX support keeps broadening",
+    "SGLang eyes 1.0 stability release in planning",
+    "llama.cpp MCP argument leakage flagged as correctness bug"
+  ],
+  "ai-trending": [
+    "Strata local inference engine gains 2,852 stars today",
+    "magnitudedev/magnitude spreads models across GPU, RAM, SSD",
+    "Agent skills and harnesses dominate GitHub trending",
+    "Unsloth bundles training plus inference in one UI",
+    "Memory layer consolidates: cognee, mem0, claude-mem",
+    "Financial agents surge: Vibe-Trading, TradingAgents"
+  ],
+  "ai-web": [
+    "Anthropic RCT tempers 'AI accelerates everything' hype",
+    "Coding agents speed adoption but not completed papers",
+    "Study released as Anthropic Institute Working Paper 2026-03",
+    "Anthropic pushes to institutionalize its research arm",
+    "OpenAI published zero new articles in this crawl",
+    "First major-lab RCT on coding agents in social science"
+  ],
+  "ai-hn": [
+    "Anthropic-OpenAI crypto statement tops HN at 1,249 points",
+    "NSA weighs restrictions on AI-powered cryptography work",
+    "OpenSSH adopts composite ML-DSA/ECDSA signatures",
+    "Tencent HyMath open math assistants hit 974 points",
+    "'Bitter lesson for agent memory' fuels skill-atrophy debate",
+    "Unverified OpenAI Poincaré claim draws skeptic pushback"
+  ],
+  "ai-ph": [
+    "Mira leads Product Hunt with 357 votes for agent workspace",
+    "PandaProbe tops discussion with 50 comments on agent errors",
+    "macOS-native Rex, Human Required, Nibbu signal local AI",
+    "Qwen4-35B-A3B brings open weights to Product Hunt",
+    "Dev tooling sweeps leaderboard: agents, coding, terminals",
+    "PandaProbe open-source approach aims to cut agent mistakes"
+  ],
+  "ai-arxiv": [
+    "FP8 training extended to sensitive multitask RL",
+    "Training-free visual token pruning arrives on ArXiv",
+    "Paper extracts GPT-2's full parameter set",
+    "New DejaVuBench targets agentic memory and long-horizon",
+    "Audit exposes agent tool contracts hiding failures",
+    "Foundation models diffuse into turbulence and mmWave RIS"
+  ],
+  "ai-community": [
+    "'OK, let's do it' nearly kills 109 of 211 databases",
+    "Agent run replay argued as first-class engineering need",
+    "99.6% of public MCP configs omit version pins",
+    "Switching 'I suggest' to 'I order you' triggered a release",
+    "Lobste.rs eyes Lean 4 proofs and Riemann Hypothesis",
+    "Blast-radius thinking urged before granting DB access"
+  ]
+}
