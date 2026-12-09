@@ -1,0 +1,74 @@
+{
+  "ai-cli": [
+    "All major AI CLI tools shipped releases in last 24h",
+    "Regressions and reliability fixes dominate over features",
+    "Agent runtime infrastructure is new battleground",
+    "Trust-eroding silent failures surface in communities",
+    "Ecosystem splits: enterprise fleet vs hacker tools",
+    "Permission bypasses and data loss bugs being closed"
+  ],
+  "ai-agents": [
+    "OpenClaw sees 500 issues and 500 PRs in 24h",
+    "Three OpenClaw releases: v2026.12.5 stable plus betas",
+    "v2026.12.5 keeps Gateway clients connected via cert renewals",
+    "v2026.12.6-beta.2 preserves chats through restarts",
+    "P0 blockers: managed-update pipeline, SQLite WAL integrity",
+    "Open:closed issue ratio 348:152 signals growing backlog"
+  ],
+  "ai-infra": [
+    "vLLM v0.35.0 milestone: 1709 commits, 571 contributors",
+    "MoE decode path is new center of gravity across engines",
+    "llama.cpp ships four builds including b13095",
+    "SGLang paces 500 PRs with KV-cache FP4 recall failures",
+    "LiteLLM tackles billing correctness and guardrail enforcement",
+    "Speculative decoding and KV-cache quantization top regressions"
+  ],
+  "ai-trending": [
+    "RinDig/icm-architect spikes +1709 treating folders as architecture",
+    "magnitudedev/magnitude gains +1409 for local inference",
+    "thesysdev/openui +1187 pushes generative-UI open standard",
+    "BitterSecurity/Decepticon +714 brings red-team hacking agents",
+    "Memory and RAG infrastructure continue massive star growth",
+    "Skill packaging emerges as first-class distribution format"
+  ],
+  "ai-web": [
+    "Claude helps find new dwarf planet candidate in public data",
+    "Candidate body exceeds 500km orbiting beyond Neptune",
+    "MIT team and Toronto PhD student independently used Claude",
+    "Anthropic follows November black hole physics breakthroughs",
+    "OpenAI posts metadata-only pieces: deployment gap and Millennium",
+    "Anthropic touts discovery; OpenAI signals enterprise adoption"
+  ],
+  "ai-hn": [
+    "Google's Nano Banana 3 tops HN with 944 points",
+    "Tencent HyMath scores 977 for open math research models",
+    "Anthropic cryptanalysis safeguards spark multiple threads",
+    "Knuth's 'Claude and TAOCP' lecture hits 773 points",
+    "Ask HN: Is AI Skill Irrelevant? draws 481 points",
+    "'AI made me quit my developer career' echoes career anxiety"
+  ],
+  "ai-ph": [
+    "Gemini 4 Live & Live Translate tops with 233 votes",
+    "OpenPencil hits 226 votes for open-source Figma alternative",
+    "axel.md brings agent orchestration to the terminal",
+    "Morrow's Company Brain builds durable agent home",
+    "Alesia launches on-device AI firewall",
+    "Opaline offers local analytics for coding agents"
+  ],
+  "ai-arxiv": [
+    "Papers probe what models know but don't say",
+    "Interpretability matures into a diagnostic discipline",
+    "Agent reliability under messy real-world conditions",
+    "Small specialized foundation models counter scaling",
+    "Causal decodability and sycophancy decomposition analyzed",
+    "Evaluation infrastructure remains first-class research problem"
+  ],
+  "ai-community": [
+    "Devs ask: how much of your code did AI write?",
+    "'30 seconds to write, 3 hours to debug' resonates",
+    "Agents pass checks because checks never ran",
+    "MCP servers drowning in redundant tool calls",
+    "Verification, grounding, cost control are new hard problems",
+    "Lobste.rs skews to hardware benchmarks and formal verification"
+  ]
+}
