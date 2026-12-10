@@ -1,0 +1,74 @@
+{
+  "ai-cli": [
+    "All 7 CLI tools shipped releases within 24 hours",
+    "Reliability, safety, and cost control dominate roadmap",
+    "Silent agent failures plague every tracker",
+    "Third-party multi-agent orchestration fills vendor gaps",
+    "MCP now de facto integration substrate across tools",
+    "Windows and Firefox regressions recur most often"
+  ],
+  "ai-agents": [
+    "OpenClaw touched 500 issues and 500 PRs in 24h",
+    "v2026.12.9-beta.2 preserves unpushed commits on reinstall",
+    "Package update rollback restores prior Gateway on failure",
+    "v2026.12.7 stable shipped 209 commits, 50 contributors",
+    "Gateway event-loop blocking and doctor hangs are P0/P1",
+    "385 issues and 326 PRs remain open and unresolved"
+  ],
+  "ai-infra": [
+    "Inference stack splits into serving vs. local edge tiers",
+    "vLLM and SGLang race toward Rust frontends",
+    "llama.cpp ships b13104 through b13132 nightlies",
+    "Vulkan qwen4exp correctness fails on 3 GPU families",
+    "LiteLLM shifts to declarative fleet control plane",
+    "Qwen4/Qwen3.8 architectures dominate support PRs"
+  ],
+  "ai-trending": [
+    "magnitudedev/magnitude leads with +1,598 stars today",
+    "hindsightai/hindsight adds +1,573 stars for agent memory",
+    "Rust engine pools GPU, RAM, SSD for local inference",
+    "Graphify hits 159,270 stars with vectorless RAG",
+    "unslothai/unsloth gains +344 on broad model support",
+    "context-mode fights context bloat with SQLite FTS5"
+  ],
+  "ai-web": [
+    "Anthropic debuts Institute Working Papers series",
+    "Paper forecasts economics of transformative AI",
+    "Large-scale review covers worker retraining evidence",
+    "Multi-agent governance maps political-economy failures",
+    "Claude aids discovery of new dwarf-planet candidate",
+    "OpenAI posts only two metadata-level index pages"
+  ],
+  "ai-hn": [
+    "Safe AI Act debate hits 326 points on HN",
+    "Anthropic blocks Claude from cryptanalysis work",
+    "Theta trains foundation model on neural network weights",
+    "UK AISI: Kimi K3.1 Pro matches Claude Mythos 5",
+    "Carmack anti-AI curiosity post draws 1,289 comments",
+    "Knuth Claude lecture reaches 1,092 points"
+  ],
+  "ai-ph": [
+    "Agent infrastructure and verification tools top PH",
+    "Viktor Jobs leads with 326 votes for outcome delegation",
+    "Lenz acts as second pair of eyes on LLM output",
+    "Vevos promises proof agents followed the playbook",
+    "Mistral Crashtral and Nano Banana 3 launch",
+    "Canva ships Cora agent via Product Hunt"
+  ],
+  "ai-arxiv": [
+    "Self-improving autonomous systems dominate submissions",
+    "Test-time learning from failures alone explored",
+    "RAG supply-chain poisoning and spoof audits studied",
+    "Mixed-depth serving and FP4 fault resilience advance",
+    "Neurosymbolic formal-methods integration gains momentum",
+    "Papers probe LLM capability limits and failure modes"
+  ],
+  "ai-community": [
+    "Local inference dominates Dev.to and Lobste.rs",
+    "Developers run models on 8GB GPUs and ESP32 chips",
+    "100M-parameter MoE streams from SD on $50 chip",
+    "Formula ties tok/s to bandwidth divided by model size",
+    "LangGraph and RAG posts shift to production concerns",
+    "Skepticism grows over p-values and lying tests"
+  ]
+}
