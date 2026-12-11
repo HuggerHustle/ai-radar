@@ -1,0 +1,74 @@
+{
+  "ai-cli": [
+    "All 7 AI CLI tools shipped patches in 24 hours",
+    "v2.1.345 of Claude Code released with fixes",
+    "Cost accounting integrity feud hits Claude, Codex, Copilot",
+    "Gemini CLI temp-directory data exposure flagged",
+    "Subagent orchestration bugs plague Gemini, OpenCode, Qwen",
+    "Cross-session state loss now top user complaint"
+  ],
+  "ai-agents": [
+    "OpenClaw cuts 3 releases; v2026.12.8 spans 150 commits",
+    "500 issues and 500 PRs touched in 24h on OpenClaw",
+    "Gateway startup hangs and RSS growth remain P0 regressions",
+    "OpenClaw beta separates app previews from Gateway",
+    "Secret redaction added to OpenClaw config backups",
+    "60% of OpenClaw touched items still open, backlog heavy"
+  ],
+  "ai-infra": [
+    "Greedy-decoding non-determinism hits vLLM, SGLang, llama.cpp",
+    "LiteLLM discloses five CVEs in a hard dependency",
+    "vLLM migrates server frontend to Rust",
+    "Ollama BSOD reported on Windows ROCm setups",
+    "KV cache becomes first-class scheduling primitive",
+    "Gateways silently drop tool-call approvals across projects"
+  ],
+  "ai-trending": [
+    "hindsight agent memory surges +2,235 stars in a day",
+    "claude-mem hits 122K+ stars for persistent context",
+    "Token-compression cluster led by headroom and context-mode",
+    "Zed's gpui Rust UI framework adds +948 stars today",
+    "weave-os/router routes prompts in under 50ms",
+    "Cloudflare security-audit-skill leads coding-agent skills surge"
+  ],
+  "ai-web": [
+    "Anthropic raises misalignment risk to low on Risk Report",
+    "Anthropic cites more capable internal Model 7 for upgrade",
+    "RSI paper: AECI over 300 by 2028 in 69% of scenarios",
+    "Anthropic Institute drops cluster of self-improvement papers",
+    "OpenAI posts only metadata-only molecular structure item",
+    "Anthropic frames self-monitoring of its own fast progress"
+  ],
+  "ai-hn": [
+    "Tweet alleging plot to kill open-weight AI hits 618 points",
+    "Gemini Transcribe 1 tops 522 points with 277 comments",
+    "Anthropic study: pretraining data can cause misalignment",
+    "Nano Banana 3 explodes to 1309 points, 591 comments",
+    "Gemini 3 Pro benchmarks spark lively HN debate",
+    "US open-weight regulation fears dominate HN sentiment"
+  ],
+  "ai-ph": [
+    "Bond leads Product Hunt with 484 votes",
+    "Kilo Desktop runs multiple coding agents, 426 votes",
+    "Dotmail by OpenAI gives ChatGPT agents email addresses",
+    "Paranormal Activity Monitor cleans runaway agent processes",
+    "Encore ships agents to production in your own cloud",
+    "Open-source launches Kilo, Encore, Playback punch above weight"
+  ],
+  "ai-arxiv": [
+    "Self-improving agent research and from-scratch LLM training rise",
+    "Paper asks when on-policy self-distillation collapses reasoning",
+    "FM-Pochi-32B is a fully open IMO-medalist LLM",
+    "Study shows video models cheat temporal reasoning via codec artifacts",
+    "Random splits found to overstate knowledge tracing",
+    "Class-level calibration found biased despite correct averages"
+  ],
+  "ai-community": [
+    "Dev.to: your agent has too many tools, Anthropic agrees",
+    "Rust worker pattern keeps passwords out of LLM context",
+    "LLM judges agree 95% but miss the crucial 5%",
+    "Parallel tool calls arrive with broken indices",
+    "Lobste.rs digs into OCaml bootstrap verification",
+    "Voice and image models benchmarked on SGLang and vLLM"
+  ]
+}
