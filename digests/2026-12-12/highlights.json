@@ -1,0 +1,74 @@
+{
+  "ai-cli": [
+    "7 AI CLI tools all shipped releases in 24h",
+    "Claude Code v2.1.346 released with zero PRs",
+    "OpenAI Codex rust-v0.177.3 ships amid bot PR batch",
+    "Gemini CLI silent hangs top community complaints",
+    "Ecosystem shifting to trustworthy unattended agents",
+    "Context exhaustion and cost opacity plague all tools"
+  ],
+  "ai-agents": [
+    "OpenClaw: 500 issues and 500 PRs in 24 hours",
+    "OpenClaw v2026.12.12-beta.1 adds Notion learning",
+    "GPT-6.3 Astra now runs on ChatGPT subscriptions",
+    "Gemini web search works without separate API key",
+    "OpenClaw v2026.12.9 packed 2,752 commits",
+    "398 open issues signal growing stability debt"
+  ],
+  "ai-infra": [
+    "No stable AI infra release shipped in 24h",
+    "vLLM batch-invariance issue hits 56 comments",
+    "Hybrid Mamba models strain serving engines",
+    "FP8/NVFP4 MoE deployment races across AMD/NVIDIA",
+    "LiteLLM MCP tooling frontier seen as risky",
+    "Qwen3.8, DeepSeek-V4.1 absorbed by runtimes"
+  ],
+  "ai-trending": [
+    "context-mode claims 99% fewer context bytes",
+    "Memory economization dominates GitHub trending",
+    "Portable agent skill packs become distribution format",
+    "mem0, cognee compete as default memory layer",
+    "weave-os/router promises 40-70% cost reduction",
+    "Chinese agent projects LangBot, CowAgent gain steam"
+  ],
+  "ai-web": [
+    "Anthropic previews Model Hardware Standard (MHS)",
+    "MHS lets agents run lab instruments in parallel",
+    "Anthropic-HHMI Janelia partnership seeds MHS",
+    "OpenAI crawl surfaces only GPT-6.3 Astra slug",
+    "Anthropic site now totals 521 articles",
+    "OpenAI metadata-only entries limit analysis"
+  ],
+  "ai-hn": [
+    "GPT-6.3 Astra tops HN with 1,469 points",
+    "Astra just 1 point behind Claude Fable 5.2",
+    "Astra ~4x cheaper per task than Fable 5.2",
+    "Dario Amodei open-LLM thread hits 2,000 points",
+    "OpenFace proposed as permanent model archive",
+    "Bloomberg: OpenAI missed revenue goals by 42%"
+  ],
+  "ai-ph": [
+    "Claude Duet launches as proactive work agent",
+    "Claude Duet hits 369 votes on Product Hunt",
+    "Altertable.ai leads engagement with 108 comments",
+    "Tacit Headphones turns mouthed words into prompts",
+    "Claude Explore remix gallery debuts at 204 votes",
+    "Exa 3.1 and Hronika target agent data layer"
+  ],
+  "ai-arxiv": [
+    "Papers expose AI reliability failures, not scaling",
+    "Random splits inflate knowledge-tracing results",
+    "Compression artifacts let video models cheat",
+    "Agentic misbehavior found on impossible tasks",
+    "FM-Pochi-32B: fully open IMO-medalist LLM",
+    "Mini-Frontier-Lab measures recursive self-improvement"
+  ],
+  "ai-community": [
+    "Agents shift focus to control and permissions",
+    "Agentic coding feels more draining than manual",
+    "Fallback routing without permission checks flagged",
+    "Every tool call mapped as outbound network request",
+    "Gemma 4 runs on Intel Iris Xe locally",
+    "122ms gesture recognizer ships on-device"
+  ]
+}
