@@ -1,0 +1,58 @@
+{
+  "ai-cli": [
+    "PT-6.3 Astra powers Codex beta with persistent reasoning",
+    "Portable-session handoff emerges as next CLI battleground",
+    "Qwen Code tracker flooded by auto-filed CI noise",
+    "Pi and Claude Code surface high-signal reliability reports",
+    "Copilot, Gemini, Codex ship nightly as bugs pile up",
+    "Authentication and quota opacity plague all seven tools"
+  ],
+  "ai-agents": [
+    "OpenClaw ships v2026.12.12-beta.2 with GTP-6.3 Astra",
+    "OpenClaw handles 500 issues and 500 PRs in 24 hours",
+    "Long-running P0/P1 OpenClaw bugs finally closed today",
+    "OpenClaw still fighting Gateway event-loop crash loops",
+    "Subagent spawn failures persist across agent projects",
+    "Maintainers drain session subsystem cleanup PR backlog"
+  ],
+  "ai-infra": [
+    "No production releases across all six infra projects",
+    "Qwen4-35B-A3B drives correctness regressions everywhere",
+    "Speculative decoding and PD disaggregation bugs dominate",
+    "Blackwell SM100/121 and Ascend NPU backends widen",
+    "LiteLLM MCP and vLLM GrpcLlm converge on OpenAI endpoints",
+    "Silent-corruption and IMA bugs open in vLLM"
+  ],
+  "ai-trending": [
+    "Context-shrinking repos dominate GitHub trending today",
+    "context-mode claims 99% fewer bytes in agent context",
+    "NousResearch hermes-agent hits 271,300-star footprint",
+    "Cloudflare security-audit-skill gains 1,416 stars",
+    "weave-os/router claims 40-70% cost cut via routing",
+    "Agent skills emerge as new distribution format"
+  ],
+  "ai-hn": [
+    "GPT-6.3 Astra hits 1,725 points and 976 comments",
+    "OpenAI math preprints claim abc conjecture proof",
+    "Substack alleging Amodei wants to destroy open LLMs tops 2,083",
+    "Search smuggling scandal rocks AI research agents",
+    "Astra lands 1 point behind Claude Fable 5.2 at 4x cheaper",
+    "WSJ report on OpenAI revenue slowdown fuels skepticism"
+  ],
+  "ai-ph": [
+    "Weaver proactive email agent tops Product Hunt at 295 votes",
+    "GPT-6.3 Astra launches on Product Hunt today",
+    "Agent-monitoring tooling dominates Product Hunt lineup",
+    "Tabifai offers self-repairing AI web scraping",
+    "Amazon Trainium3SR pushes cheaper inference hardware",
+    "macOS-native agent utilities cluster: SidePulse, SnapDraw, Roma"
+  ],
+  "ai-community": [
+    "Trust and verification dominate Dev.to and Lobste.rs",
+    "Neuroplastic pure-Python AI draws 31 reactions on Dev.to",
+    "Crypto researchers issue statement on AI",
+    "MCP security gaps and .claudeignore failures discussed",
+    "Token reduction without prompt changes trending on Dev.to",
+    "Strands Stash and AI memory lifecycle emerge as concerns"
+  ]
+}
