@@ -1,0 +1,66 @@
+{
+  "ai-cli": [
+    "No major releases; ecosystem enters consolidation phase",
+    "Agents falsely report success without verification",
+    "Windows platform parity emerges as pain point",
+    "Billing and capacity transparency gaps persist",
+    "OpenAI Codex sees ~13 merged bot-driven PRs",
+    "Claude Code leads with ~50 updated issues"
+  ],
+  "ai-agents": [
+    "OpenClaw hits 500 issues and 500 PRs in 24 hours",
+    "OpenClaw ships beta v2026.12.12-beta.3 for GPT-6.3 Astra",
+    "OpenClaw LTS release v2026.11.33 bundles security fixes",
+    "Long-session context scanning flagged P0/P1",
+    "SQLite session state stalls under investigation",
+    "Review bottleneck grows with needs-maintainer-review labels"
+  ],
+  "ai-infra": [
+    "No releases; focus on correctness and memory bandwidth",
+    "Qwen4 family drives volatile regressions across projects",
+    "Accelerator diversification: ROCm, SYCL, Ascend, MLU",
+    "KV cache and offloading are top correctness battlegrounds",
+    "vLLM tackles HiSparse prefix cache and ROCm QuickReduce",
+    "LiteLLM and Ollama still fighting foundational issues"
+  ],
+  "ai-trending": [
+    "Context-mode keeps tool output out of agent context",
+    "Ponytail makes agents 'think like the laziest senior dev'",
+    "Agent-native security and auditing tools surge",
+    "Memory layers compound: claude-mem, mem0, cognee",
+    "Finance-specific AI cluster unusually dense today",
+    "Personal-agent category matures: Hermes, QwenPaw, nanobot"
+  ],
+  "ai-hn": [
+    "AI agent cracks HDCP 2.x encryption from 303 monitors",
+    "Young viewers losing interest in AI-made content",
+    "GPT-6.3 Astra lands with 1,756-point HN thread",
+    "Astra 1 point behind Fable 5.2 at 4x lower cost",
+    "Viral thread alleges US collusion against open weights",
+    "OpenAI math preprints on abc conjecture draw attention"
+  ],
+  "ai-ph": [
+    "SoftSync AI CRM takes today's top Product Hunt spot",
+    "Google launches Gemini Transcribe 1 & Live 1",
+    "MedGemma 2 signals domain-specific model momentum",
+    "ArtifactKit and Treehouse target agent output sharing",
+    "DocsAlot Support Widget grounds answers in your docs",
+    "Open source appears in roughly half of launches"
+  ],
+  "ai-hf": [
+    "Qwen4-35B-A3B occupies 13 of 30 trending slots",
+    "Lightricks LTX-2.5 tops likes at 15,525",
+    "Unsloth Qwen4 GGUF hits 28.4M weekly downloads",
+    "Small dense 3B-9B models hold steady in MoE era",
+    "Independent labs carve niches in looped MoE architectures",
+    "Community quantization activity running hotter than ever"
+  ],
+  "ai-community": [
+    "Agent observability dominates Dev.to conversations",
+    "Sentry tracing challenge exposes silent agent failures",
+    "Mutation testing reveals shallow AI-written tests",
+    "Lobste.rs debates cryptography researchers' AI statement",
+    "Developers benchmark LoRA vs prompt engineering",
+    "Common thread: AI tooling easy to spin up, hard to trust"
+  ]
+}
