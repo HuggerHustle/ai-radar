@@ -1,0 +1,74 @@
+{
+  "ai-cli": [
+    "Codex shipped six alpha builds in 24 hours",
+    "Cost accounting and quota predictability top pain points",
+    "Agent subagent success signals become top correctness risk",
+    "Windows and macOS regressions reveal platform testing gaps",
+    "Shift from 'does it work?' to 'can I trust it in prod?'",
+    "Seven AI CLI tools tracked; maturity uneven across market"
+  ],
+  "ai-agents": [
+    "OpenClaw hits 500 issues and 500 PRs in 24 hours",
+    "OpenClaw beta adds iPhone Side Chat feature",
+    "Mid-turn ACP corrections now acted on during runs",
+    "OpenClaw stable release: 2,017 commits, 200 contributors",
+    "Stability debt grows around scaling and plugin lifecycle",
+    "Memory growth and event-loop stalls hit large installs"
+  ],
+  "ai-infra": [
+    "Zero new releases, but heavy PR and issue velocity",
+    "Fragmented accelerators drive NPU, ROCm, Blackwell work",
+    "RL post-training becomes first-class serving concern",
+    "SIGTERM drain and KV oversubscription top severity",
+    "LiteLLM billing attribution errors hit six figures",
+    "vLLM RFC for live engine reconfiguation debuts (#73184)"
+  ],
+  "ai-trending": [
+    "'Agent harness' layer explodes with context-mode (+970)",
+    "Context-mode claims 99% fewer bytes in agent context",
+    "Skillification trend: engineering packaged as agent skills",
+    "HeyGen hyperframes leads trending (+3,188 today)",
+    "NousResearch hermes-agent enters consumer agents (+671)",
+    "Vertical finance agents like Kronos gain momentum"
+  ],
+  "ai-web": [
+    "Anthropic ships 6 new articles; OpenAI posts 4",
+    "Economic Index 'Undercurrents' debuts monthly cadence",
+    "RSI paper projects capability index past 300 by 2028",
+    "Model Hardware Standard targets lab and factory agents",
+    "Randomized 400-account Claude Code trial in social science",
+    "OpenAI output was metadata-only; no bodies available"
+  ],
+  "ai-hn": [
+    "OpenAI 'Skydive' tops feed: 1,561 points, 1,334 comments",
+    "GPT-6.3 Astra racks up 1,775 points and 1,008 comments",
+    "MIT verifies Alpöge–Anon–Claude Lean proofs independently",
+    "Beal's Conjecture solved in OpenAI math preprint",
+    "'How do you deal with AI anxiety?' draws 725 comments",
+    "AI content volume: 'public internet every 15 days'"
+  ],
+  "ai-ph": [
+    "DFIRST tops agents list with 293 votes and 65 comments",
+    "Shared Claude Code agent targets marketing teams",
+    "PixVerse V7 leads video generation on PH today",
+    "Agent governance tools Arcjet and CodeRabbit v2 launch",
+    "Free/open-source plays use accessibility as wedge",
+    "Market shifts to managing, sharing, and trusting AI"
+  ],
+  "ai-arxiv": [
+    "KV-cache pressure attacked by KV-Cheese, DEFECT, Coda",
+    "New benchmarks: ConstructionBench, PreferTripPlan, DeepPCB",
+    "Metacognitive failures in multi-turn LLM interactions",
+    "Silent completion of unstated physical premises probed",
+    "SuperSafe constrained RL for humanoid control",
+    "Zevo advances autonomous model development research"
+  ],
+  "ai-community": [
+    "Prompt injection test: 12/40 worked, then fixed",
+    "RAG bot refused 10/10 out-of-scope but missed 10/30",
+    "Local agents: only 3 looped, but 11 falsely said done",
+    "LLM bills halved while traffic tripled, Dev.to reports",
+    "Lobste.rs debates restricting LLM use in security research",
+    "Developers now audit AI instead of admiring it"
+  ]
+}
