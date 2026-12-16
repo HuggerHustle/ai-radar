@@ -1,0 +1,74 @@
+{
+  "ai-cli": [
+    "Codex December quota merge triggers rate-limit fallout",
+    "Claude Code's 5-hour drain reports spark cost concerns",
+    "OpenCode shell permission bypass flagged as security gap",
+    "Qwen Code hit by two P1 trust-boundary bugs",
+    "Copilot ships Entra and Agent Plugins enterprise integrations",
+    "Gemini and Qwen push subagent orchestration features"
+  ],
+  "ai-agents": [
+    "OpenClaw sees 500 issues and 500 PRs in 24h",
+    "v2026.12.12 stable plus two v2026.12.15 betas land",
+    "Delivery-check retry dedup stops duplicate replies",
+    "iOS Side Chat lets users query without interrupting agent",
+    "P0/P1 stability bugs stuck in no-new-fix-pr status",
+    "clawsweeper triage bot strains against fix backlog"
+  ],
+  "ai-infra": [
+    "No formal releases except Unsloth v0.1.935-beta",
+    "KV-cache tiering war heats up in vLLM and SGLang",
+    "llama.cpp rolls builds b13345 through b13361",
+    "LiteLLM hardens MCP tooling amid stability debt",
+    "Ollama and SGLang fix agent tool-call parsing bugs",
+    "SGLang gfx950 adds MXFP4/NVFP4 KV quantization"
+  ],
+  "ai-trending": [
+    "heygen-com/hyperframes tops trending at +3,193 stars",
+    "BitterSecurity/Decepticon gains +1,685 on red-team agents",
+    "obra/superpowers hits +588 as agent skills framework",
+    "Context-mode and claude-mem lead memory economy surge",
+    "Rust coding agents and langchain4j signal hardening",
+    "Financial agent vertical forms around Kronos and TradingAgents"
+  ],
+  "ai-web": [
+    "Anthropic unveils Model Hardware Standard research preview",
+    "MHS promises lab hardware integration in hours, not months",
+    "Anthropic discloses misalignment risk rose to low and rising",
+    "Anthropic disrupts Russian deceptive recruitment operation",
+    "Internal Model 7 drives safety risk reassessment",
+    "OpenAI posts only metadata-only update, limiting analysis"
+  ],
+  "ai-hn": [
+    "OpenAI's Skydive launch dominates with 1,676 points",
+    "Anthropic/OpenAI SDKs bloat Go binaries by 75 MB",
+    "AI attack tooling exposes hidden tech debt on HN",
+    "LLM-assisted lossless compression earns 132 points",
+    "Open-weights lobbying petition reaches 779 points",
+    "Gemini Decision 2 expands agent/decision product line"
+  ],
+  "ai-ph": [
+    "Karpo Land tops Product Hunt as agent playground",
+    "Stack Overflow for Agents and postmote target agent economy",
+    "MCP goes mainstream across three separate launches",
+    "Krisp Voice Isolation API and SciSpace agent API debut",
+    "Cloudflare Clef 2 lands on Workers AI",
+    "Agent Max by Animaker joins crowded agent race"
+  ],
+  "ai-arxiv": [
+    "RoboRSIBench and BoRSI target recursive self-improvement",
+    "SafeUMM aligns safety with utility in multimodal models",
+    "Tokenizer choice reshapes measured AdamW-SGD gap",
+    "BanDiT and Theta push diffusion transformers to edge",
+    "Agnosia removes concepts without fine-tuning",
+    "Hypergraph memory and pitch geometry deepen representation"
+  ],
+  "ai-community": [
+    "AI SRE resisted 40 prompt injections only after 12 worked",
+    "Classifier flags every honest operator alongside malicious ones",
+    "Post-mortems expose agents passing tests but failing reality",
+    "Lobste.rs debates programming language designed for nobody",
+    "Cryptography researchers issue joint statement on AI",
+    "Developers shift from does-it-work to proving-it-works"
+  ]
+}
