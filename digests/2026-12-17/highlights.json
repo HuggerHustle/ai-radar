@@ -1,0 +1,74 @@
+{
+  "ai-cli": [
+    "Codex, Gemini, Claude hit trust erosion at ops layer",
+    "Shared quota economics spark Codex trust backlash",
+    "Gemini CLI, Claude Code silent failures mask real errors",
+    "OpenCode, Pi session-state corruption around undo/fork",
+    "Guardian v3 shadow reviews arrive in Codex",
+    "Windows ConPTY, Wayland parity remain adoption tax"
+  ],
+  "ai-agents": [
+    "OpenClaw hits 500 issues and 500 PRs in 24h",
+    "OpenClaw ships v2026.12.15-beta.2 and v2026.12.13",
+    "v2026.12.13: 162 commits, 121 PRs, 49 contributors",
+    "P0 Windows update hang still unresolved in OpenClaw",
+    "Crash-loop reports pile up with stale triage tags",
+    "Delivery checks now await retry instead of duplicating"
+  ],
+  "ai-infra": [
+    "vLLM, SGLang converge on KV cache correctness",
+    "Four of six projects have open RFCs pending",
+    "No high-severity bugs in tensor kernels today",
+    "llama.cpp, Ollama absorb MoE cache pressure locally",
+    "LiteLLM battles provider-translation fidelity bugs",
+    "Unsloth stabilizes ROCm, drops QLoRA precision penalty"
+  ],
+  "ai-trending": [
+    "BitterSecurity/Decepticon soars +2,614 stars today",
+    "heygen-com/hyperframes gains +2,118 stars",
+    "mattpocock/skills trends on agent best practices",
+    "openai/plugins gains +620 stars on trending list",
+    "Agent memory, retrieval named core bottlenecks",
+    "Rust rig framework reaches 9,475 stars"
+  ],
+  "ai-web": [
+    "Anthropic drops 7 articles in one dense day",
+    "Economic Index: AI-exposed productivity up 6 points",
+    "Arm co-develops Anthropic's Model Hardware Standard",
+    "Anthropic, OpenAI, Meta disrupt Russian op together",
+    "Anthropic proposes embedded independent evaluators",
+    "OpenAI publishes zero new content this cycle"
+  ],
+  "ai-hn": [
+    "'I don't want your goddamn Claude output' hits 854",
+    "OpenAI Skydive thread reaches 1,689 points",
+    "Google ships Gemini Live Duplex, Titanium, Decision 2",
+    "Allstate discloses AI-driven attack on HN",
+    "FTC's $1B Google school AI settlement discussed",
+    "Open-weights advocacy thread hits 1,168 points"
+  ],
+  "ai-ph": [
+    "Karpo Land tops Product Hunt with 370 votes",
+    "Krisp Voice Isolation API lands 315 votes",
+    "Agent identity and context layer is today's theme",
+    "Stoic Browser gives agents signed-in workspaces",
+    "Stack Overflow for Agents launches on PH",
+    "tiun Revenue Agent signals revenue-generating agents"
+  ],
+  "ai-arxiv": [
+    "RoboRSIBench tests recursive self-improvement agents",
+    "Theta: foundation model pretrained on neural net weights",
+    "Agnosia enables training-free alignment",
+    "BanDiT brings once-for-all pruning to diffusion transformers",
+    "Paper questions LLM-as-a-judge evaluation metrics",
+    "Tokenizer choice skews AdamW-SGD gap measurements"
+  ],
+  "ai-community": [
+    "MCP apps debate dominates Dev.to with 95 reactions",
+    "Memory-poisoning attacks stress-test MCP apps",
+    "Twenty runs per case: evaluating ADK agents",
+    "Lobste.rs weighs in on AI's cultural impact",
+    "Cryptography researchers issue joint statement",
+    "Semantic caching and token budgets gain traction"
+  ]
+}
