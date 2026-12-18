@@ -1,0 +1,74 @@
+{
+  "ai-cli": [
+    "Claude Code v2.1.352 ships stacked-branch review",
+    "Token bloat and usage limits dominate all CLI communities",
+    "Windows and Wayland regressions are top bug class",
+    "Silent failures and opaque safety classifiers raise trust issues",
+    "OpenAI Codex has ~14 hot issues today",
+    "Context economy is the cross-tool theme of the day"
+  ],
+  "ai-agents": [
+    "OpenClaw: 495 issues and 500 PRs in 24 hours",
+    "OpenClaw ships v2026.12.14 stable and beta.3 patch",
+    "Gateway startup memory regressions hit OpenClaw users",
+    "Stale P1/P2 backlog from August still unfixed",
+    "Maintainer-authored PRs dominate OpenClaw merge queue",
+    "Five agent projects covered in ecosystem digest"
+  ],
+  "ai-infra": [
+    "vLLM touches 500 PRs in a single day",
+    "No major releases; stack in hardening phase",
+    "ROCm, Intel XPU, and SM12x NVFP4 demand new kernels",
+    "RL and agentic workloads become first-class in vLLM",
+    "Ollama and LiteLLM hit memory leaks, quant refusals",
+    "KV-cache correctness bugs in llama.cpp and Unsloth"
+  ],
+  "ai-trending": [
+    "OpenAI plugins repo gains 1,248 stars in one day",
+    "Gemini-skills signals Google's parallel skills abstraction",
+    "herr-agent tops agent category at 273K stars",
+    "Vectorless RAG rises with PageIndex and LEANN",
+    "Agent memory tools claude-mem, mem0, cognee surge",
+    "Token-efficiency tools caveman and headroom trend"
+  ],
+  "ai-web": [
+    "Anthropic unveils FlashProve cryptographic inference proofs",
+    "Provable inference tackles model provenance and tampering",
+    "Report raises routing-substitution and token-tamper risks",
+    "OpenAI posts only metadata items today: PBC and Enterprise",
+    "OpenAI slugs point to enterprise reporting, not research",
+    "Anthropic frames verifiability as global-stability issue"
+  ],
+  "ai-hn": [
+    "Mistral 5 Nano and Flash tops HN at 879 points",
+    "\"I don't want your Claude output\" hits 1,799 points",
+    "Claude Conjectures sparks 262-comment ethics debate",
+    "Google suspends GCP project over Gemini terms violation",
+    "Google faces $1B FTC settlement on school AI mode",
+    "Skepticism grows over pricing lock-in and AI slop"
+  ],
+  "ai-ph": [
+    "Kea by Heard Labs leads PH with 351 votes",
+    "Willow Notetaker counters the 'bot joins meeting' stigma",
+    "Coding-agent tooling cluster: Paradev, Zots, viewtower.ai",
+    "Gleap 2 ships ticket-to-code agent pipeline",
+    "NVIDIA Nemotron 3.5 Decision launches open-source",
+    "Google Lyria 4 and AWS Amplify compete on PH"
+  ],
+  "ai-arxiv": [
+    "Weight-space sampling reframes LLM generation as posterior sampling",
+    "\"Reckless Self-Improvement\" measures AI trustworthiness",
+    "Safety Handshakes and information-theoretic containment proposed",
+    "Speculative expert prefetching targets deployment efficiency",
+    "New benchmarks: citation grounding and multilingual alignment",
+    "Few-step video generation and diffusion RL scaling advance"
+  ],
+  "ai-community": [
+    "Hidden prompt injection demo targets browsing agents",
+    "Semantic cache hits wrongly treated as permission checks",
+    "LLM cost-per-task math breaks down real economics",
+    "RAG returns right document but wrong answer",
+    "JVM AI guardrails shared on Dev.to",
+    "Lobste.rs asks who AI is really built for"
+  ]
+}
