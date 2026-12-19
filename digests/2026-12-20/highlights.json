@@ -1,0 +1,66 @@
+{
+  "ai-cli": [
+    "OpenCode v2.6.5 and Qwen Code v0.30.8 ship new releases",
+    "Cost and context observability dominates CLI tool concerns",
+    "Subagent false success reporting plagues multiple tools",
+    "OpenCode free-tier saga draws 488 comments",
+    "Codex /rewind demand hits 164 upvotes",
+    "Sandbox escapes and permission gaps raise security worries"
+  ],
+  "ai-agents": [
+    "OpenClaw hits 395 issues and 500 PRs in 24 hours",
+    "OpenClaw v2026.12.16 spans 288 commits, 66 contributors",
+    "Gemini Helium selectable in new OpenClaw beta",
+    "Session-state correctness is top OpenClaw theme",
+    "Update and upgrade reliability labeled release-blocker",
+    "Prompt-cache stability and auth regressions persist"
+  ],
+  "ai-infra": [
+    "NVFP4 and MXFP4 quantization paths drive kernel work",
+    "Silent correctness regressions hit quantized KV cache",
+    "Day-zero support races for DeepSeek-V4.1 and GLM-5.x",
+    "vLLM carries heaviest correctness-regression load",
+    "Rust KV cache RFC proposed for vLLM",
+    "Tool-call dropping affects agentic workloads"
+  ],
+  "ai-trending": [
+    "Agent Skills ecosystem maturing into standard layer",
+    "antirez/ds4 hand-written DeepSeek 4 engine gains 95 stars",
+    "Local-first inference and memory tools surging",
+    "Knowledge infra shifts away from pure vector search",
+    "Agentic finance verticals clustering hard",
+    "NVIDIA physicsnemo gains 305 stars in a day"
+  ],
+  "ai-web": [
+    "Anthropic blocks LLM pretraining research on next Opus",
+    "Anthropic deliberately slows its own AI R&D gains",
+    "Safeguards tie to Claude Opus 5.5 as reference point",
+    "OpenAI publishes no new content in this cycle",
+    "Policy operationalizes Responsible Scaling into gating",
+    "Fallback lets blocked users work on earlier models"
+  ],
+  "ai-hn": [
+    "Anthropic safeguards policy triggers major HN backlash",
+    "Mistral 5 Nano and Flash tops HN with 1678 points",
+    "Gemini Helium draws 807 points and 659 comments",
+    "'Anthropic is a threat to scientific freedom' trends",
+    "MIT+NO CLAUDE License satire spreads on HN",
+    "Claude Conjectures accused of copying unpublished results"
+  ],
+  "ai-ph": [
+    "OpenAI Day theme tags 15 of 18 launches",
+    "Agentcall lets AI agents speak 90+ languages",
+    "Revolte 2.0 launches as always-on software factory",
+    "Agent governance emerges as distinct subcategory",
+    "Agentcall leads with 402 votes and 120 comments",
+    "Swytchcode Agent Policies targets multi-agent coordination"
+  ],
+  "ai-community": [
+    "Dev.to asks: can you prove why AI declined a customer?",
+    "Prompt injection demo hides command in a web page",
+    "Agent failures hide behind 'all green' logs",
+    "GLM 5.4 lands on Bedrock per community chatter",
+    "OpenAI models write custom GPU kernels in 28 hours",
+    "Lobste.rs debates AI's societal footprint philosophically"
+  ]
+}
