@@ -1,0 +1,74 @@
+{
+  "ai-cli": [
+    "Claude Code v2.1.353 ships with MCP Skills GA",
+    "Silent data loss named top defect class across AI CLIs",
+    "Two-speed market: frontier tier vs velocity tier emerges",
+    "OpenCode, Pi, Qwen Code outpace docs with fast iterations",
+    "Community builds missing middle layer: handoffs, quota HUDs",
+    "Sandbox isolation and session persistence top priorities"
+  ],
+  "ai-agents": [
+    "OpenClaw: 453 issues, 500 PRs updated in 24 hours",
+    "OpenClaw v2026.12.18-beta.1 overhauls knowledge memory import",
+    "Guest tool-call approval lands in OpenClaw beta release",
+    "iOS Side Chat arrives in OpenClaw v2026.12.15",
+    "Mid-turn steering added for ACP agents",
+    "Long-lived session state bugs frustrate OpenClaw power users"
+  ],
+  "ai-infra": [
+    "vLLM scheduler pluggability and prefix-cache correctness work",
+    "llama.cpp battles post-#34202 performance regressions",
+    "LiteLLM carries critical spend-enforcement billing bugs",
+    "Unsloth pivots to agent-facing Connect Apps MCP gateway",
+    "AMD/ROCm and Blackwell SM120 users hit worst regressions",
+    "SGLang tackles hybrid prefix-cache and CI/H100 capacity"
+  ],
+  "ai-trending": [
+    "OpenAI openai/plugins hits +1,136 stars in one day",
+    "Google gemini-skills launches with +718 stars",
+    "mattpocock/skills tops trending at +1,243 stars",
+    "Agent memory race: claude-mem, mem0, OpenViking, cognee",
+    "Token-efficiency tools caveman and headroom spike",
+    "Graphify-Labs/graphify vectorless RAG hits 162k stars"
+  ],
+  "ai-web": [
+    "Anthropic and OpenAI publish 12 new articles today",
+    "Anthropic, OpenAI, Meta disrupt Russia recruitment operation",
+    "Anthropic analyzes 207,000 research sessions in new paper",
+    "FlashProve cryptographic inference verification updated",
+    "OpenAI feed shows GPT Live 1.2 and Intelligent UI",
+    "OpenAI items are URL-only, no analyzable text"
+  ],
+  "ai-hn": [
+    "Mistral 5 Nano and Flash tops HN at 1643 points",
+    "Gemini Helium most-commented thread with 474 comments",
+    "Anthropic open-sources Rattle language with parser bug post",
+    "Meta Muse Glimmer 1.5 and GPT-Live-1.2 draw traffic",
+    "Benchmark pathology post earns strong HN reception",
+    "Distillation evidence paper fuels provenance debate"
+  ],
+  "ai-ph": [
+    "LayerPx leads Product Hunt with 582 votes",
+    "Ateve agent search layer scores 440 votes",
+    "Infino, EvalRouter, Plumbline push cost transparency",
+    "Clueso AI chat-based video editing draws attention",
+    "Open-source Caramel-2 voice model launches",
+    "Hermes Mobile official iOS app debuts at 151 votes"
+  ],
+  "ai-arxiv": [
+    "Joint Discrete Diffusion tackles low-step quality collapse",
+    "Executable annotations expose SAE feature description flaws",
+    "KV-cache eviction and low-bit optimizer papers surge",
+    "Agent harness breakdown and negotiation attack papers land",
+    "World models expand into robotics and driving safety",
+    "Benchmarks push into video editing and well-log interpretation"
+  ],
+  "ai-community": [
+    "Execution Is Cheap Now. Attention Isn't tops Dev.to",
+    "AI agent guardrails barista post hits 48 reactions",
+    "Agent answered despite incomplete evidence tool warning",
+    "Dev.to debates code review without reading code",
+    "Lobste.rs reflects on language design in AI era",
+    "Passing checks is not being right, posts converge"
+  ]
+}
