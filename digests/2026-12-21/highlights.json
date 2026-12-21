@@ -1,0 +1,66 @@
+{
+  "ai-cli": [
+    "No headline features ship as tools enter consolidation phase",
+    "Users frustrated by opaque usage-allowance accounting",
+    "Silent failures plague blocked domains and cache invalidation",
+    "Multi-agent orchestration emerges as next competitive frontier",
+    "Codex ships rust-v0.180.0-alpha.12 amid bot PR sweep",
+    "Cross-machine session portability becomes key battleground"
+  ],
+  "ai-agents": [
+    "OpenClaw sees 500 issues and 500 PRs in 24 hours",
+    "Memory and heap pressure hit resource-constrained hosts",
+    "Prompt-cache and session-state correctness dominate work",
+    "P1 subagent spawn failure still lacks a merged fix",
+    "Windows and macOS update reliability bugs pile up",
+    "Retried attachments now matched by content, not path"
+  ],
+  "ai-infra": [
+    "No project shipped a release in the last 24 hours",
+    "vLLM sees 500+ touched PRs amid Marlin-to-Humming migration",
+    "llama.cpp changes GPT-NeoX numerics, forcing re-baselining",
+    "Blackwell, RDNA4, and non-NVIDIA silicon get heavy work",
+    "P/D disaggregation remains top reliability risk class",
+    "AMD, Intel, Qualcomm, Ascend, and Apple MLX all advanced"
+  ],
+  "ai-trending": [
+    "Agent harness and skills consolidation drives GitHub momentum",
+    "antirez/ds4 local DeepSeek 4 engine gains 202 stars today",
+    "1jehuang/jcode hits 180 stars as Rust multi-agent harness",
+    "Token efficiency becomes a first-class coding-agent concern",
+    "Offensive security automation emerges as distinct vertical",
+    "Vectorless RAG challenges the vector-DB default stack"
+  ],
+  "ai-hn": [
+    "HN backlash against Anthropic dominates the front page",
+    "\"MIT + NO CLAUDE\" license and crawler blockers go viral",
+    "Mistral 5 Nano and Flash tops with 1690 points",
+    "Gemini Helium draws 825 points and 671 comments",
+    "Gemini chat-title leak fuels data-privacy debate",
+    "Meta's Muse ad-targeting plans keep harvesting criticism alive"
+  ],
+  "ai-ph": [
+    "Launch day skews toward agent tooling and dev infrastructure",
+    "Botato brings AI agents into live meetings, 207 votes",
+    "Voice and identity theme spans Muse Voice to HeyGen Vault",
+    "Wring 2.0 redacts secrets before pasting into chatbots",
+    "ABBYY FineParser cuts LLM token costs by 40%",
+    "Open-weight and self-hosted options fill a quarter of launches"
+  ],
+  "ai-hf": [
+    "Qwen4-35B-A3B MoE family dominates the weekly leaderboard",
+    "unsloth Qwen4 GGUF alone pulls 38.8M downloads",
+    "Lightricks/LTX-2.5 tops likes at 16,520 for image-to-video",
+    "DeepSeek-V4.1-Flash drives heavy fine-tuning activity",
+    "Uncensored variants rack up massive download counts",
+    "Mistral NemoChonk and NVIDIA Nemotron round out the week"
+  ],
+  "ai-community": [
+    "Devs share hard lessons on trusting AI agents in production",
+    "Prompt injection turning documents into attackers is loudest theme",
+    "Runaway token spend and agent memory top practical concerns",
+    "45-comment thread debates copying static CLAUDE.md files",
+    "ReptClip gives AI scoped project context, 74 reactions",
+    "Firecracker sandboxes pitched for untrusted agent code"
+  ]
+}
