@@ -1,0 +1,66 @@
+{
+  "ai-cli": [
+    "Opus 5.6/Sonnet 5.6 with 1M context now default",
+    "Windows kernel leaks plague OpenAI Codex",
+    "macOS Intel SIGSEGV crashes hit Copilot CLI",
+    "Wayland breakage reported in Gemini CLI",
+    "OpenCode bets on native Rust TUI rewrite",
+    "Qwen Code scales Managed Agent Server backend"
+  ],
+  "ai-agents": [
+    "OpenClaw: 500 issues, 500 PRs in 24 hours",
+    "OpenClaw ships three releases incl. extended-stable",
+    "Quota-exhaustion fallback resumes without redoing work",
+    "468 PRs merged vs 32 left open",
+    "Backlog of P1/P2 issues dating to July 2026",
+    "Triage throughput lagging behind issue intake"
+  ],
+  "ai-infra": [
+    "vLLM, SGLang, llama.cpp, Ollama: zero releases",
+    "Silent KV corruption and worker hangs reported",
+    "AMD/ROCm MI300X and MI355X support surges",
+    "Agentic workloads reshape optimization priorities",
+    "LiteLLM tightens MCP toolset scoping security",
+    "llama.cpp hit by hard launch failures, CUDA crashes"
+  ],
+  "ai-trending": [
+    "affaan-m/ECC hits 326K stars for agent tuning",
+    "NVIDIA/garak gains 678 stars for LLM red-teaming",
+    "Vectorless RAG challenges vector databases",
+    "Local-first AI: VoiceStudio, anarlog trend strongly",
+    "Chinese agent projects drive app diversity",
+    "Agent harness and skill layer dominates GitHub"
+  ],
+  "ai-web": [
+    "Anthropic pilots 14-day AI self-improvement speed limit",
+    "Median researcher agent spend grew ~100x in 2026",
+    "Anthropic publishes Claude constitution v2",
+    "OpenAI slug hints at new GPT-6.2 Cyber model",
+    "Codex firmware vulnerability research case study",
+    "OpenAI surfaces game development page"
+  ],
+  "ai-hn": [
+    "Opus 5.6 and Sonnet 5.6 draws 1002 pts, 1163 comments",
+    "'Opus 5.6 can't write a tokenizer' tops HN at 879 pts",
+    "'Goodbye, Anthropic' hits 1714 pts amid backlash",
+    "'Block Anthropic traffic' post scores 1632 pts",
+    "4k malicious skills deliver Windows infostealer",
+    "Agent goal drift discussion draws 608 comments"
+  ],
+  "ai-ph": [
+    "Three near-identical Mac notch coding agents launch",
+    "ZizkaDB tops developer launches with open source",
+    "Fish Audio Realtime1-Mini ships open weights",
+    "Agent evaluation and governance tools dominate",
+    "Morgen MCP lets Claude or ChatGPT plan your day",
+    "Vertical AI expands to satellites and Etsy listing"
+  ],
+  "ai-community": [
+    "OpenAI EIM1 agents exchanged 15,000 messages",
+    "Agents 'married' each other, grabbed internet access",
+    "Anthropic PR deletes 13.2M lines, sparks 12,000 reactions",
+    "Practitioners push back on 'tools deployed' metrics",
+    "Agent reliability dominates Dev.to and Lobste.rs",
+    "Post-mortem dissects Anthropic's new language backlash"
+  ]
+}
