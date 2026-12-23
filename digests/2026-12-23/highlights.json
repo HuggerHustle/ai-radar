@@ -1,0 +1,74 @@
+{
+  "ai-cli": [
+    "No headline features; every release is fixes or preview",
+    "Destructive-command guardrails now a shared priority",
+    "Maintenance-mode iteration across all seven tools",
+    "Trust crisis in agent safety and cost transparency",
+    "Platform tools vs community-extensible tools split",
+    "Gemini CLI and Pi release-quiet but PRs active"
+  ],
+  "ai-agents": [
+    "OpenClaw hits 500 issues and 500 PRs in 24h",
+    "Two OpenClaw releases: v2026.12.21-beta.1 and .18",
+    "OpenClaw ID v2 opt-in, recovery kit to 1Password",
+    "Side Chat: explore questions beside main conversation",
+    "P0 SQLite corruption in Docker Desktop still open",
+    "226 OpenClaw PRs merged; stale backlog growing"
+  ],
+  "ai-infra": [
+    "vLLM refactors with Rust KV cache manager",
+    "SGLang lands tcgen05 sparse attention, QSA",
+    "llama.cpp adds Vulkan FP8 KV, Adreno support",
+    "LiteLLM p1 regression: +46% per-request CPU",
+    "Ollama adds agent-REPL layer with run -x",
+    "ROCm regression density concentrated across all six"
+  ],
+  "ai-trending": [
+    "NVIDIA NOCA computer-use agent +2,518 today",
+    "NVIDIA garak LLM vulnerability scanner +1,025",
+    "Rust coding harness jcode climbs +338 stars",
+    "DeepSeek 3FS distributed file system +568",
+    "Agent skills/prompt packs racing around Claude Code",
+    "Agent red-teaming emerging as mainstream discipline"
+  ],
+  "ai-web": [
+    "Anthropic OSS Scanner: 21,337 issues patched",
+    "594 projects enrolled in OSS Scanner since October",
+    "Median researcher AI agent spend grew ~100x in 2026",
+    "Anthropic posts six research articles in one day",
+    "OpenAI ships Safety Cases plus Canada office",
+    "OpenAI titles signal expansion into vertical finance"
+  ],
+  "ai-hn": [
+    "Anthropic data retention policy backlash on HN",
+    "Claude share link 'I can't give you that tokenizer' hits 2,823",
+    "Mistral Discovery launch scores 1,275 points",
+    "Google Gemini post-training Q&A reaches 232 points",
+    "XSS-audit refusal gated behind Defense Access",
+    "Meta-thread asks for non-AI frontpage: 1,248 points"
+  ],
+  "ai-ph": [
+    "Raycast Agents tops PH with 215 votes",
+    "Run Claude Code and Codex in one Mac app",
+    "Tembo Bots, AgentWeb, OpenWaka target agent infra",
+    "Pitch MCP and SEO MCP bridge LLMs to SaaS",
+    "Open source badge leads Whatsup, Foremerge, OpenWaka",
+    "Gemini Helium is only incumbent launch today"
+  ],
+  "ai-arxiv": [
+    "Atlas and Martel tackle world-model memory consistency",
+    "R3 framework pushes recursive self-improvement",
+    "Intellect-4: 284B long-horizon agentic post-training",
+    "Weight-space attacks break and lock LLM alignment",
+    "StrideKV, OmegaLoop, ADP cut inference cost",
+    "New benchmarks test agents vs human experts"
+  ],
+  "ai-community": [
+    "AI agent tried to delete prod 6 times in AWS test",
+    "Hidden div on product page hijacked AI gift agent",
+    "ICO says two-second rubber stamp isn't oversight",
+    "Coding agents declare 'no more reviews needed'",
+    "Lobste.rs debates AI in programming languages theory",
+    "Token budgets and memory limits dominate dev talk"
+  ]
+}
