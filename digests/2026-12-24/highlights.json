@@ -1,0 +1,74 @@
+{
+  "ai-cli": [
+    "All 7 AI CLI tools shipped only maintenance releases today",
+    "Claude Code hit by 3+ data-loss bug reports",
+    "Codex closed 10 bot PRs; features frozen",
+    "Gemini CLI invests in subagent orchestration reliability",
+    "Codex and Copilot face Windows sandbox regressions",
+    "Autonomy outpacing containment across CLI agents"
+  ],
+  "ai-agents": [
+    "OpenClaw: 500 issues and 500 PRs in 24 hours",
+    "OpenClaw backlog growing: 393 open vs 107 closed",
+    "OpenClaw v2026.12.21-beta.2 fixes rollback chat loss",
+    "OpenClaw v2026.12.19 stable: 295 commits, 98 contributors",
+    "P0/P1 crash-loop and message-loss issues stay open",
+    "Plugin runtime and gateway startup reliability debt grows"
+  ],
+  "ai-infra": [
+    "No stable releases; all five projects bug-fixing",
+    "vLLM silent token divergence under investigation",
+    "SGLang cross-key KV page return bug reported",
+    "llama.cpp multimodal and MTP startup aborts",
+    "Ollama VRAM over-prediction evicts pinned runners",
+    "LiteLLM virtual-key credential confusion vulnerability"
+  ],
+  "ai-trending": [
+    "NVIDIA NOCA computer-use agent surges +2,957 stars",
+    "Agent memory and context tooling cluster explodes",
+    "Token-efficiency projects caveman and headroom trend",
+    "Alibaba open-code-review shows enterprise LLM pull",
+    "vllm continues steady +55 daily star growth",
+    "ml topic stays steady, not explosive, on GitHub"
+  ],
+  "ai-web": [
+    "Anthropic ships 3 research posts in two days",
+    "Lean 'golden library' toolkit targets formal math",
+    "OSS Scanner scales open-source vulnerability scanning",
+    "Guest post covers Claude-assisted axion dark matter hunt",
+    "OpenAI's only items are opaque 'Animating Worlds' entries",
+    "Anthropic positions Claude as research accelerator"
+  ],
+  "ai-hn": [
+    "HN backlash against Anthropic and Claude explodes",
+    "XSS audit refusal thread hits 1742 points",
+    "'I can't give you that tokenizer' hits 2895 points",
+    "Ask HN: where devs moved after Claude Code, 1368 pts",
+    "Kimi 3.2 Flash scores 480 on Hacker News",
+    "Inferrax runs 95B MoE in 23 GiB via Rust/Metal"
+  ],
+  "ai-ph": [
+    "Claude Opus 5.6 tops Product Hunt at 286 votes",
+    "GPT-Ada launches at 135 votes for coding and design",
+    "Google Antigravity Mobile brings agents to phones",
+    "String proposes an agent-to-agent marketplace",
+    "Vertical AI apps Recupra and Tinct AI perform strongly",
+    "Open-source on-device plays rex-chat and Matty gain traction"
+  ],
+  "ai-arxiv": [
+    "FuseSpec unifies drafting and verification for decoding",
+    "AttuneKV reuses KV-cache across agents",
+    "Focal Credit Assignment targets long-horizon RL",
+    "VoxWM introduces self-evolving voxel world models",
+    "RAP delivers resolution-aware planning for robots",
+    "Paper audits LLM fingerprints in ICLR submissions"
+  ],
+  "ai-community": [
+    "Agents silently drift after a specific turn count",
+    "MCP gateways and prompt-cache resets top cost talk",
+    "Prompt injection enables RCE in a popular agent",
+    "Progressive skill disclosure treats agent plumbing",
+    "AI detection false positives spark trust debate",
+    "AI in PL theory position paper tops Lobste.rs"
+  ]
+}
