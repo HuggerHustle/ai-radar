@@ -1,0 +1,74 @@
+{
+  "ai-cli": [
+    "Cross-tool digest covers 8 AI CLI tools",
+    "Claude Code ships v2.1.358 Windows Bash safety fix",
+    "Codex runs seven-alpha stabilization sprint",
+    "Gemini CLI lands sandbox and path-safety PRs",
+    "Ecosystem shifts to reliability and cost transparency",
+    "Users allege silent quota and model-routing downgrades"
+  ],
+  "ai-agents": [
+    "OpenClaw hits 500 issues and 500 PRs in 24 hours",
+    "Two releases: v2026.12.21-beta.3 and v2026.12.20",
+    "v2026.12.20 packs 171 commits from 67 contributors",
+    "Shell approvals now bound to program and script",
+    "P0/P1 regressions from 2026.9.x cycle still open",
+    "Digest covers OpenClaw, Hermes, IronClaw, QwenPaw"
+  ],
+  "ai-infra": [
+    "Six projects tracked with no major releases this window",
+    "vLLM tracker #27433 swells to 114 comments",
+    "SGLang shows 73 issues and 500 PRs churn",
+    "LiteLLM p0 credential exfil and budget leaks reported",
+    "KV-cache economics and multi-hardware parity dominate",
+    "Agentic tool-calling now primary workload driver"
+  ],
+  "ai-trending": [
+    "Agent skills and harnesses dominate trending board",
+    "stablyai/orca breakout with +3,035 stars today",
+    "NVIDIA/NOCA climbs +1,669 stars on computer-use agents",
+    "Anthropic sandbox-runtime adds +435 stars",
+    "pydantic/monty secure Python sandbox gains +118",
+    "Vendors align on skill plus sandbox paradigm"
+  ],
+  "ai-web": [
+    "OpenAI publishes one new agent-related index page",
+    "Anthropic posts zero new articles this crawl",
+    "Item arrived metadata-only with unverifiable title",
+    "Title 'Surprising Agent Behavior In Eim1' from URL slug",
+    "No responsible technical conclusions possible",
+    "OpenAI showing near-daily agent content cadence"
+  ],
+  "ai-hn": [
+    "Anthropic faces full-blown trust crisis on HN",
+    "Mistral Discovery tops feed at 1,582 points",
+    "Moonshot Kimi 3.2 Flash sparks China gap debate",
+    "Open-source advocates organize for Washington fight",
+    "Codex and Claude flagged for over-cautious refusals",
+    "Jensen Huang calls Nvidia a frontier model company"
+  ],
+  "ai-ph": [
+    "17 AI launches skew toward agent infrastructure",
+    "Playyy leads with 292 votes, Mistral 5 at 256",
+    "Devin launches for iPhone and iPad",
+    "Lelu, Statefold, Things MCP orbit coding agents",
+    "6 of 17 products explicitly open source",
+    "YoLearn Live Tutor drives 67 comments on 132 votes"
+  ],
+  "ai-arxiv": [
+    "50 papers probe agent reliability and honesty",
+    "Marlin fixes looped LM multi-hop reasoning",
+    "Polyphase Looped LMs reframe looping as inference",
+    "Timestamp leakage found in intrusion detection",
+    "Positional inference attacks mislead evaluations",
+    "AI-for-science delivers verifiable energy bounds"
+  ],
+  "ai-community": [
+    "Agent reliability and safety dominate Dev.to and Lobste.rs",
+    "VS Code extension author suspended twice by own tool",
+    "Agent applied for nonexistent internships, all green",
+    "Prompt injection and MCP server risks under scrutiny",
+    "Lobste.rs top post: AI in programming languages theory",
+    "Cost tuning and local LLMs on Android round out reads"
+  ]
+}
