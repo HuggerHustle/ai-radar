@@ -1,0 +1,66 @@
+{
+  "ai-cli": [
+    "Claude Code, Codex, Gemini CLI headline 7-tool digest",
+    "Opus 5.6 'paranoia about guardrails' sparks debate",
+    "Focus shifts from raw capability to verifiability",
+    "Model-routing opacity in Codex draws complaints",
+    "Gemini CLI subagents falsely report GOAL success",
+    "Holiday week still ships patches and security fixes"
+  ],
+  "ai-agents": [
+    "OpenClaw hits 500 issues and 500 PRs in 24h",
+    "v2026.12.24-beta.1 preserves chats on rollback",
+    "Gateway main-thread blocking tops complaint list",
+    "SQLite state corruption recurs in upgrade threads",
+    "157 contributors in latest stable release cut",
+    "P0/P1 issues remain open awaiting maintainer review"
+  ],
+  "ai-infra": [
+    "vLLM ships v0.36.0 with Qwen4 MoE multi-vendor",
+    "KV-cache tiering and prefix reuse lead engineering",
+    "llama.cpp races to onboard Qwen4 MoE, Kimi-K3",
+    "SGLang pushes XPU/MLU/PPU and PD-KV roadmaps",
+    "LiteLLM rewrites core in Rust for scale",
+    "Tool-call parsing is the industry's sharpest edge"
+  ],
+  "ai-trending": [
+    "DSH mobile coding agent pulls ~2,460 stars in a day",
+    "Claude Code and Codex become extension substrates",
+    "Token compression tools headroom and caveman trend",
+    "pydantic/monty treats AI code as untrusted input",
+    "litellm adds Rust core, hits 100+ LLM APIs",
+    "Persistent memory systems become core infrastructure"
+  ],
+  "ai-hn": [
+    "Anthropic opt-out traces controversy tops Ask HN",
+    "Claude refuses XSS audit without Defense Access",
+    "Open-source AI lobby preps Washington fight",
+    "Mistral Discovery targets frontier science users",
+    "'We are entering the software singularity' explodes",
+    "Ask HN on leaving Claude Code draws 1,409 points"
+  ],
+  "ai-ph": [
+    "Agent-native tooling emerges as its own category",
+    "n8n Werk runs coding agents and bots side by side",
+    "Six of eleven launches carry Open Source topic",
+    "Fastdive lets you talk to your Mac while it watches",
+    "Incumbents ship focused capabilities, not new products",
+    "Railway Express and Ralph Shell target coding agents"
+  ],
+  "ai-arxiv": [
+    "Self-improving agent harnesses dominate submissions",
+    "RSIBench, RSI-Galaxy optimize scaffolds recursively",
+    "WorldShop enables training-free world model editing",
+    "CDLM-Solver compresses diffusion text to 16 steps",
+    "Papers audit LLM-as-a-Judge bias and fairness",
+    "World models pitted against VLA policies"
+  ],
+  "ai-community": [
+    "Agent reasoning traces diverge from actual tool calls",
+    "9-line completion script has two exploitable holes",
+    "Longer wrong answers fool LLM judges",
+    "AI-detector false positives investigated on Lobste.rs",
+    "Grug-brained caution on AI-accelerated coding",
+    "Bottleneck shifts to code review as coding speeds up"
+  ]
+}

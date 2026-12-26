@@ -1,0 +1,85 @@
+# ArXiv AI Research Digest 2026-12-26
+
+> Source: [ArXiv](https://arxiv.org/) (cs.AI, cs.CL, cs.LG) | 50 papers | Generated: 2026-12-26 01:03 UTC
+
+---
+
+# ArXiv AI Research Digest — December 26, 2026
+
+## 1. Today's Highlights
+
+Today's submissions reveal a strong convergence on **self-improving agent harnesses**: multiple papers (RSIBench, RSI-Galaxy, Beyond target-score optimization) treat the scaffold surrounding an LLM—prompts, tools, memory, context management—as the primary object of recursive optimization, raising new safety questions. A second major thread concerns **world models**: WorldShop, WAM-vs-VLA, and Strongly Language-Centric Causal World Models collectively probe how predictive environment models compare to direct action policies and how language can serve as a deep structural prior rather than a shallow prompt. **Efficiency at inference** also features prominently, with CDLM-Solver compressing diffusion text generation into 16 steps and HyLin/Reversing the Matthew Split targeting long-context attention and KV-cache bottlenecks. Finally, several papers (Auditing LLM-as-a-Judge Biases, Do LLM Reviewers Favor LLM-Rewritten Papers?, Audit Starvation) scrutinize the fairness and reliability of LLM-mediated evaluation, suggesting the field is turning its critical lens inward.
+
+---
+
+## 2. Key Papers
+
+### 🧠 Large Language Models (architecture, training, alignment, evaluation)
+
+| Paper | Authors | Summary |
+| :--- | :--- | :--- |
+| [WorldShop: Training-Free Scene Editing for Interactive World Models](http://arxiv.org/abs/2612.41455v1) | Akdemir, Dalva, Yanardag | Introduces a training-free method for revising already-generated content in autoregressive world models, addressing a key limitation where exploration is controllable but generation is not. This enables interactive editing of world state without retraining, a practical step toward genuinely steerable generative environments. |
+| [Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning](http://arxiv.org/abs/2612.41432v1) | Elsayed, Heakl, Shaker et al. | Instead of executing algorithms in text, an LLM writes a single algorithmic step directly into transformer weights, which a looped block then repeats as needed. This bridges the gap between LLMs' explanatory and executional abilities, offering a new paradigm for length-generalizing algorithmic reasoning. |
+| [Auditing LLM-as-a-Judge Biases in Decision Models](http://arxiv.org/abs/2612.41429v1) | Deng, Xu, Zhao | Systematically audits positional, majority, and authority biases in System-One style LLM judges that return probabilities directly. Since downstream systems act on threshold crossings, small evaluative biases can decisively flip outcomes, making this audit highly consequential for deployed decision pipelines. |
+| [CDLM-Solver: Continuous Diffusion Language Models Can Generate One Thousand Tokens in 16 Steps](http://arxiv.org/abs/2612.41338v1) | Zhang, Luo, Hu et al. | Presents a solver that produces coherent 1000-token outputs in only 16 denoising steps for continuous diffusion language models. This substantially narrows the inference-speed gap between diffusion LMs and autoregressive models, strengthening the case for parallel text generation. |
+| [HyLin: Modality-Aware Hybrid Attention for Efficient Long-Context Vision-Language Models](http://arxiv.org/abs/2612.41283v1) | Qiu, Zhong, Gu et al. | Proposes a hybrid attention scheme that adapts to modality and retain-cost, avoiding both expensive full-attention layers and uniform intra-layer hybrids. This addresses a critical bottleneck for ultra-long multimodal sequences in both understanding and video generation. |
+| [Reversing the Matthew Split in KV Retention](http://arxiv.org/abs/2612.41245v1) | Wu, Wen | Identifies a "Matthew split" pathology in greedy KV eviction, where a few tokens accumulate disproportionate attention while others are starved. Proposes a retention strategy that rebalances cache allocation, improving long-context serving quality under fixed budgets. |
+
+### 🤖 Agents & Reasoning (planning, tool use, multi-agent, chain-of-thought)
+
+| Paper | Authors | Summary |
+| :--- | :--- | :--- |
+| [RSIBench: Can AI Agents Improve Their Own Harnesses?](http://arxiv.org/abs/2612.41450v1) | Zhang, Cao, Gu et al. | Provides a benchmark specifically targeting recursive self-improvement of agent harnesses—the prompts, tools, memory, and feedback loops around a model. This formalizes a near-term, tractable path to RSI and gives the community a measurable target. |
+| [RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents](http://arxiv.org/abs/2612.41368v1) | Li, Liu, Jiang et al. | Directly addresses the harness as the decisive factor for long-horizon tool-use reliability, evolving and internalizing scaffolds for general agents. Complements RSIBench by providing a constructive method rather than only an evaluation. |
+| [Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure](http://arxiv.org/abs/2612.41435v1) | Mo, Cheng, Ding | Builds a multi-agent system designed for long-horizon research problems where partial results accumulate over years before closure. This targets a genuine limitation of current LLM agents that only cover short fragments of extended research programs. |
+| [Beyond target-score optimization: safety-gated recursive self-improvement of clinical AI agents](http://arxiv.org/abs/2612.41292v1) | Xi, Hu, Wang et al. | Shows that rising target scores can mask broken decision procedures in clinical self-improving agents, and proposes safety-gating the self-editing loop. This is an important cautionary counterpoint to the RSI enthusiasm seen elsewhere today. |
+| [Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss](http://arxiv.org/abs/2612.41406v1) | Mehmet Iscan | Demonstrates that a single unsuitable retrieved record can cause a coding agent to fail tasks it would otherwise solve, and proposes a last-place memory scheme with bounded net loss. This gives per-run, not just in-expectation, guarantees for agent memory—an uncommon and useful property. |
+| [Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses](http://arxiv.org/abs/2612.41397v1) | Deng, Zhang, Wang et al. | Reveals a new attack surface where malicious composition across distinct carriers (skills, memory, MCP tools) evades single-carrier defenses. As harnesses become more pluggable, this identifies a security gap that existing component-level defenses cannot cover. |
+| [Audit Starvation: When Budget-Constrained Oversight of LLM Agents Neglects Violation Types](http://arxiv.org/abs/2612.41276v1) | Aymen Fakhreddine | Shows that spending a fixed audit budget on the most "suspicious" actions systematically neglects entire categories of violations. This is a concrete failure mode for practical oversight regimes and points toward budget allocation fixes. |
+
+### 🔧 Methods & Frameworks (new techniques, benchmarks, efficiency improvements)
+
+| Paper | Authors | Summary |
+| :--- | :--- | :--- |
+| [WAM Beats VLA on Most Tasks in a Controlled Comparison](http://arxiv.org/abs/2612.41454v1) | Wu, Dong, Li et al. | Conducts a controlled comparison between world action models and vision-language-action models using comparable-scale backbones, isolating architecture from pretraining confounds. This is one of the first clean head-to-head evaluations of these two paradigms on robotic tasks. |
+| [CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows](http://arxiv.org/abs/2612.41332v1) | Wang, Fang, Fang et al. | Introduces a benchmark testing multimodal agents on real professional CAD workflows rather than toy tasks. This probes whether impressive model capabilities translate into reliable completion of expert-level productivity work. |
+| [3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements](http://arxiv.org/abs/2612.41291v1) | Xiao, Zhang, Wang et al. | Tackles a subtle evaluation problem: testing only the latest request misses broken features, while rerunning all past tests penalizes user-requested changes. This benchmark models requirement churn realistically, an under-addressed dimension in coding-agent evaluation. |
+| [MurdokuBench: Interactive Multimodal Reasoning with Verifiable Solutions](http://arxiv.org/abs/2612.41301v1) | Yan, Yang, Liu | Pairs floor-plan and text views of 1000 logic puzzles, letting agents inspect, edit, and run code with fully verifiable solutions. This directly tests whether agents can reconcile equivalent representations of the same problem. |
+| [A Progressively Compensated Linear Indexer for Sparse Attention](http://arxiv.org/abs/2612.41318v1) | Li, Xu, Yang et al. | Exploits the observation that index heads can identify promising keys even when they cannot select the final attention set, using progressive compensation. This yields a more reliable sparse-attention routing mechanism with modest overhead. |
+| [DuetQ: Jointly Optimizing Codebooks and Assignments for Low-Bit Post-Training Quantization](http://arxiv.org/abs/2612.41241v1) | Gu, Yang, Wang et al. | Jointly optimizes codebooks and assignments instead of treating them separately, improving LLM quality at extremely low bit widths. This matters for deploying large models under tight memory constraints. |
+| [When Can a Disconnected Agent Act? Budgeted Policy Leases and Safe Abstention Under Stale State](http://arxiv.org/abs/2612.41317v1) | Kurni, Krishnamaneni | Introduces time-bounded, authority-enforced policy leases rather than cached verdicts for offline agents facing stale policy state. This formalizes sound authorization with explicit abstention, an important primitive for safely deploying disconnected agents. |
+| [cinnamon: A Python Library for Declaring, Checking, and Reusing Configuration Spaces in Machine Learning](http://arxiv.org/abs/2612.41309v1) | Federico Ruggeri | Shifts configuration from single-run declarations to reusable configuration spaces with early validation of invalid combinations. This targets a pervasive source of wasted compute and irreproducibility in ML experimentation. |
+
+### 📊 Applications (domain-specific, multimodal, code generation)
+
+| Paper | Authors | Summary |
+| :--- | :--- | :--- |
+| [Strongly Language-Centric Causal World Models](http://arxiv.org/abs/2612.41447v1) | Cai, Chen, Xu et al. | Argues that much scene progression is best modeled in text and defines language centricity along two dimensions, contrasting with video world models that treat language as a one-shot prompt. This reframes language as a structural substrate for world modeling rather than a shallow conditioning signal. |
+| [At the Edge of Medical Understanding: Benchmark for Prediction and Insight Generation on Anomalous Cases](http://arxiv.org/abs/2612.41423v1) | Littor, Naik, Horvitz et al. | Uses thousands of published case reports about clinical anomalies as a benchmark for detecting and reasoning about atypical patients. This exploits a rich, community-curated signal that has been largely untapped for AI evaluation. |
+| [Learning to Trade Efficiently with Financial World Models](http://arxiv.org/abs/2612.41421v1) | Merchant, Levy, Balestriero | Tests whether learning to predict market outcomes outperforms directly learning to act under a fixed compute budget, decomposing decision-making into prediction and portfolio optimization. This provides a clean empirical answer in a domain with well-known downstream objectives. |
+| [RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents](http://arxiv.org/abs/2612.41437v1) | Xu, Yan, Li et al. | Trains robot-use agents across multiple simulators to introduce genuine physical variation instead of sharing one dynamics model. This addresses a key source of overfitting in single-simulator RL for manipulation. |
+| [eCREAM-medCorpus-v1.1: 9.3 Million Clinical Notes from Five Italian Emergency Departments](http://arxiv.org/abs/2612.41323v1) | Ferrazzi, Calderaro, Campana et al. | Releases a large-scale, de-identified corpus of real-world emergency department notes, addressing a major scarcity in clinical NLP. Its scale and multi-site origin make it valuable for both modeling and governance research. |
+| [Semantically-guided Dynamic Metric Learning for Zero-Shot Urban Traffic State Inference](http://arxiv.org/abs/2612.41272v1) | Li, Liao, He et al. | Leverages LLM-augmented knowledge graphs to infer traffic states at unseen nodes lacking direct sensor coverage. This tackles a practical coverage gap in urban transportation management where full instrumentation is infeasible. |
+| [Dual-Contrastive Sparse Autoencoders Reveal Features of Musical Interpretation](http://arxiv.org/abs/2612.41246v1) | Chen, Cherep, Maes et al. | Uses dual-contrastive sparse autoencoders to disentangle work identity from performance style in audio embeddings. This provides computational evidence for a long-standing musicological debate about what constitutes a work versus its interpretation. |
+| [Patch-Conditioned Regression Recovery from Partial Success in Coding Agents](http://arxiv.org/abs/2612.41320v1) | Hong Nguyet Anh, Luong | Focuses on the under-studied "partial success" regime where a coding agent's patch fixes the requested issue but introduces regressions. This is a practically important evaluation gap, since binary pass/fail misses a common real-world failure mode. |
+| [Drift Is Easy, Parsing Is Hard: Diagnosing and Fixing Instruction Following Under Code-Switching](http://arxiv.org/abs/2612.41238v1) | Kumar, Hsieh | Introduces CS-IF, a benchmark of 5,977 conversations across ten language pairs where every code-switched request has an English twin. This isolates parsing failures from comprehension failures in bilingual instruction following. |
+| [Do LLM Reviewers Favor LLM-Rewritten Papers?](http://arxiv.org/abs/2612.41229v1) | Jie Ying | Tests whether LLM reviewers systematically prefer LLM-rewritten manuscripts over human-written versions of the same science. If confirmed, this raises a fairness concern for authors who do not use LLMs in writing. |
+
+---
+
+## 3. Research Trend Signal
+
+Three interconnected trends stand out from today's submissions. First, **the harness is becoming the unit of optimization and evaluation**: RSIBench, RSI-Galaxy, and the safety-gated clinical RSI paper all treat the scaffold around the model—not the model weights—as the locus of self-improvement, while Cross-Carrier Composition Attacks and Audit Starvation expose the security and oversight gaps this creates. Second, **world models are maturing into a contested paradigm**: WAM Beats VLA offers a rare controlled comparison, Strongly Language-Centric Causal World Models repositions language as deep structure, and WorldShop tackles post-hoc editability—together suggesting the field is moving past "can we build one?" toward "when and how should we?" Third, **evaluation is turning reflexive**: multiple papers audit LLM judges, LLM reviewers, and audit-budget allocation itself, indicating growing recognition that AI-mediated evaluation is now infrastructure requiring its own scrutiny. Underlying all three is a consistent push toward efficiency (CDLM-Solver, HyLin, Reversing the Matthew Split) and domain grounding (CADFlow, MurdokuBench, clinical corpora).
+
+---
+
+## 4. Worth Deep Reading
+
+1. **[WAM Beats VLA on Most Tasks in a Controlled Comparison](http://arxiv.org/abs/2612.41454v1)** — Head-to-head comparisons between world action models and vision-language-action models have been notoriously confounded by mismatched backbones, action heads, and training data. This paper claims to control for those factors using comparable-scale pretrained backbones, which if sound would make it a reference point for the entire embodied-AI community. The headline result is strong enough that the experimental design deserves close scrutiny.
+
+2. **[RSIBench: Can AI Agents Improve Their Own Harnesses?](http://arxiv.org/abs/2612.41450v1)** — Recursive self-improvement is often discussed abstractly; this paper operationalizes it around harness evolution, which is arguably the most tractable near-term version of the loop. Reading it alongside **RSI-Galaxy** and the **safety-gated clinical RSI** paper gives a full picture of the method, the benchmark, and the risks in one sitting.
+
+3. **[Beyond target-score optimization: safety-gated recursive self-improvement of clinical AI agents](http://arxiv.org/abs/2612.41292v1)** — This is the necessary counterweight to today's RSI optimism. Its core insight—that correcting one clinical decision can silently break others while target scores rise—generalizes far beyond medicine to any self-editing agent optimized against a narrow metric. Anyone building or evaluating self-improving systems should read this before deploying them.
+
+---
+*This digest is auto-generated by [ai-radar](https://github.com/HuggerHustle/ai-radar).*
