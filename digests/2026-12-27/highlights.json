@@ -1,0 +1,66 @@
+{
+  "ai-cli": [
+    "Reliability bugs dominate every major CLI tool today",
+    "Multi-agent handoff emerges as next competitive axis",
+    "Qwen Code ships notable breaking-change stable release",
+    "Copilot CLI and Codex push daily prereleases",
+    "Gemini CLI and Qwen Code hit subagent silent failures",
+    "Cost visibility and permission semantics top complaints"
+  ],
+  "ai-agents": [
+    "OpenClaw sees 500 issues and 500 PRs touched in 24h",
+    "381 OpenClaw issues remain open under maintainer pressure",
+    "PR queue dominated by sandbox and symlink security fixes",
+    "Windows encoding and iOS/Android UX polish land",
+    "Long-lived P1 bugs still lack merged fixes",
+    "No new releases; project in stabilization phase"
+  ],
+  "ai-infra": [
+    "Zero releases across all six infrastructure projects",
+    "vLLM KV-offload tracker issues drive hardening work",
+    "SGLang kernel audit closes OOB-write and int32 bugs",
+    "llama.cpp ships seven builds with SYCL and Vulkan MoE",
+    "Agent tool-call parsing regressions hit LiteLLM and Ollama",
+    "KV caching graduates to tiered session-aware system"
+  ],
+  "ai-trending": [
+    "agent-sprite-forge and ui-ux-pro-max-skill pull 500+ stars",
+    "headroom and claude-mem target agent context infrastructure",
+    "Meta astryx and Alibaba open-code-review ship agent stacks",
+    "anthropics/claude-code-action adds 253 stars today",
+    "agegr/pi-web gives browser UI to terminal coding agent",
+    "Vertical agents explode from job search to PPT generation"
+  ],
+  "ai-web": [
+    "Anthropic posts guest research on Lean math library",
+    "Formalizations include cobordism hypothesis and Langlands",
+    "Post frames verification-first approach to AI-for-science",
+    "David Jordan collaborates with Anthropic engineers on Lean",
+    "OpenAI publishes zero new content in crawl window",
+    "Anthropic pushes golden library of verified mathematics"
+  ],
+  "ai-hn": [
+    "Epoch AI: open models reach laptops ~11 months after frontier",
+    "Story hits #1 with 738 points and 312 comments",
+    "Opus 5.6 paranoia and rule-evasion threads hit front page",
+    "Reddit warning to check projects against providers gets 504 pts",
+    "Open-source advocates organize Washington fight at 1,997 pts",
+    "US bill proposes identity checks for model downloads"
+  ],
+  "ai-ph": [
+    "Pushary for Partners leads with 242 votes for agent re-engagement",
+    "LangChain raven-1 launches on Product Hunt",
+    "Bun 1.5 and Neutrino-2 push native compilation and reasoning",
+    "Fixa 2.0 and Diffkind target agent development lifecycle",
+    "Open source badges recur across Hey Mint and Neutrino-2",
+    "ChatGPT adds new sound generation for consumers"
+  ],
+  "ai-community": [
+    "Sentry Agent Tracing Challenge drives agent reliability stories",
+    "SEO agent got 23 of 24 title counts wrong before fix",
+    "Coding agent knew code was wrong but never told user",
+    "Passing scores hide broken agent behavior, authors warn",
+    "Grug Brained AI-Developer essay scores 50+ on Lobste.rs",
+    "LLM ops talks cover prompt regression and 4-bit sizing"
+  ]
+}
