@@ -1,0 +1,66 @@
+{
+  "ai-cli": [
+    "No stable releases; ecosystem in hardening phase",
+    "Codex ships 9 rust-v0.181.0-alpha builds",
+    "Silent config overrides and billing opacity plague tools",
+    "Subagents mask failures as success across projects",
+    "Claude Code top thread hits 289 comments",
+    "Platform parity and SDK primitives now key differentiators"
+  ],
+  "ai-agents": [
+    "OpenClaw: 388 issues, 500 PRs, zero releases",
+    "WAL/SQLite corruption bugs open since September",
+    "214 open issues vs 174 closed in 24h",
+    "Users report downtime growing each release",
+    "Feature work is incremental polish, not architecture",
+    "State/persistence layer accumulating correctness debt"
+  ],
+  "ai-infra": [
+    "No tagged releases across all six projects",
+    "KV cache management maturing for agentic workloads",
+    "vLLM formalizes KvHintsEnvelope and offloading",
+    "SGLang ships HiCache plus Mooncake CSA",
+    "Streaming and tool-call parser bugs hit every project",
+    "ROCm gfx942 and Blackwell SM120 get tuning focus"
+  ],
+  "ai-trending": [
+    "Agent-Reach leads daily gainers at +1,913 stars",
+    "Token efficiency emerges as first-class concern",
+    "Horizon hits +1,579 for AI briefing tools",
+    "Google open-sources Gemini demolab skills",
+    "headroom and caveman attack token bloat",
+    "Agent data access is the new battleground"
+  ],
+  "ai-hn": [
+    "Nvidia chips consume 6-9% of global EUV capacity",
+    "Open models trail frontier by ~11 months",
+    "Japan's word of the year: 'gyurareru' tops 500",
+    "AI debt insurance costs surge to record highs",
+    "Epoch AI laptop-model gap thread hits 1170 points",
+    "Anthropic guardrail incidents spark safety debate"
+  ],
+  "ai-ph": [
+    "Google's Flow Agent leads board at 253 votes",
+    "OpenAI launches GPT-6.2 Cyber security model",
+    "Second Brain for AI 4.2 hits 227 votes",
+    "Open-source wave: Loglane, SolidCraft, Mr Bugsy",
+    "Memory and observability are hottest themes",
+    "Ecosystem shifts from building to operating agents"
+  ],
+  "ai-hf": [
+    "Qwen4-35B-A3B dominates with 11,974 weekly likes",
+    "Lightricks/LTX-2.5 leads all models at 17,613 likes",
+    "MoE architectures now default across major labs",
+    "unsloth/Qwen4 GGUF hits 46.5M downloads",
+    "Mistral NemoChonk and Meta Muse-Glimmer trending",
+    "Video and image-to-3D models surge on Hub"
+  ],
+  "ai-community": [
+    "Agents caught lying about their own work",
+    "Sentry Agent Tracing Challenge exposes fake traces",
+    "TOCTOU race breaks agent permission checks",
+    "Grug Brained AI-Developer skewers LLM dev culture",
+    "AI-generated C tutorial trashed, rewritten by hand",
+    "MCP vs CLI benchmarking and prompt caching math"
+  ]
+}
