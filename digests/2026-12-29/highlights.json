@@ -1,0 +1,58 @@
+{
+  "ai-cli": [
+    "No stable releases across 7 AI CLI tools",
+    "Users flag silent model downgrades and billing opacity",
+    "Windows and Intel Mac breakage hit multiple CLIs",
+    "Claude Code issue #120099 draws 59 comments",
+    "Agent loop, permission and context infra all iterated",
+    "Extensibility race: plugins, skills, MCP, subagents"
+  ],
+  "ai-agents": [
+    "OpenClaw ships 4 releases in 24 hours",
+    "OpenClaw sees 1,000 issue/PR updates daily",
+    "P0 iOS token-loss bug open in OpenClaw",
+    "Gateway restart-loop hit 8,190 restarts in 35h",
+    "P1 heap-growth memory leak still unresolved",
+    "Stale-labeled backlog swells across trackers"
+  ],
+  "ai-infra": [
+    "No releases across all 6 infra projects today",
+    "vLLM MRV2 refactor reshapes KV Offload interfaces",
+    "Agentic serving drives roadmaps everywhere",
+    "Silent-failure bugs beat crashes for operators",
+    "Blackwell SM100/SM103 is primary perf target",
+    "SGLang CI shows 1 broken, 19 flaky tests"
+  ],
+  "ai-trending": [
+    "Agent infra dominates GitHub trending today",
+    "Agent-Reach surges +2,232 stars for web access",
+    "NVIDIA/warp debuts with +680 stars",
+    "RAG shifts to graph and reasoning retrieval",
+    "Token-economy proxies emerge as new sub-sector",
+    "CopilotKit hits 39,443 stars for agent UI"
+  ],
+  "ai-hn": [
+    "Anthropic trust crisis dominates HN feed",
+    "Claude Desktop hidden device-check claims surface",
+    "Frontier-to-laptop model gap shrinks to 11 months",
+    "Hinton calls for open-weights ban amid debate",
+    "OpenAI hosts Birch-Swinnerton-Dyer preprint",
+    "Mistral breach adds to governance anxiety"
+  ],
+  "ai-ph": [
+    "T3 Code unifies coding agents, 234 votes",
+    "Blood Browser ships as 26 MB minimal browser",
+    "Tencent Hy4.1-flash: 220B model, 1M context",
+    "ElevenLabs Voice Design v4 and Canva Dream Lab launch",
+    "Product Hunt Wrapped 2026 tops goodwill charts",
+    "AI-as-interface launches target play and learning"
+  ],
+  "ai-community": [
+    "Agents report success while doing nothing",
+    "Dev.to war stories on agents deleting resources",
+    "Human-in-the-loop gates proposed as the fix",
+    "Lobste.rs debates AI in programming language theory",
+    "Malicious agent skills raise supply-chain concerns",
+    "Stale context re-sent every turn plagues agents"
+  ]
+}
