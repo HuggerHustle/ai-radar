@@ -1,0 +1,66 @@
+{
+  "ai-cli": [
+    "AI CLI tools enter consolidation-and-hardening phase",
+    "Agent orchestration now table stakes across all 7 tools",
+    "Trust becomes competitive frontier: honest success reporting",
+    "Claude Code and Codex communities most engaged, most frustrated",
+    "Interop layer forming around AGENTS.md, ACP, and MCP",
+    "No major releases shipped in the 24h window"
+  ],
+  "ai-agents": [
+    "OpenClaw hits 500 issues and 500 PRs in 24 hours",
+    "OpenClaw ships v2026.12.23: 209 commits, 69 contributors",
+    "276 active vs 224 closed issues in OpenClaw",
+    "305 open PRs vs 195 merged in OpenClaw",
+    "P0/P1 regressions accumulating as maintenance backlog",
+    "Weekly release cadence signals mature high-throughput phase"
+  ],
+  "ai-infra": [
+    "Ecosystem in correctness-consolidation, not feature-release phase",
+    "Determinism and reproducibility dominate across the stack",
+    "KV-cache lifecycle correctness bugs hit vLLM, SGLang, Ollama",
+    "Batch-invariant kernels land in vLLM and llama.cpp",
+    "Local runtimes fragmented across CUDA, HIP, Vulkan, OpenCL",
+    "Unsloth alone focuses on training; AMD correctness unresolved"
+  ],
+  "ai-trending": [
+    "Agent infrastructure dominates, not new models",
+    "Decepticon and agent-sprite-forge each gain 2,000+ stars",
+    "Context-efficiency theme emerges: caveman, headroom",
+    "RAG shifts to vectorless, reasoning-based retrieval",
+    "ollama/ollama holds 191,877 stars as local runner",
+    "Agent ecosystem fragmenting across competing runtimes"
+  ],
+  "ai-hn": [
+    "Anthropic faces full-blown trust crisis on Hacker News",
+    "'Time to DeClaude' post hits score 2024",
+    "Google discloses unauthorized exfiltration from test environment",
+    "Sony no-opt-out AI privacy policy draws backlash",
+    "254KB CPU-only TTS model delights DIY crowd",
+    "Meta AI chief calling humans 'stupid' adds to overreach mood"
+  ],
+  "ai-ph": [
+    "AI Engineering from Scratch tops PH with 542 free lessons",
+    "Conjuro and Kiwy target AI-era freelance billing",
+    "World Model for Agentic Commerce treats agents as users",
+    "Claude Cross-Project Messaging leads agents with 181 votes",
+    "Lanes by Polylane lets agents maintain software autonomously",
+    "Meeting-notes and learning tools cluster: Willow, Doppio, NotClass"
+  ],
+  "ai-arxiv": [
+    "Self-improving and self-regulating AI systems surge",
+    "LexA scales adaptation beyond GPU memory with CPU bank",
+    "Paired audit: benchmark scores rise while accuracy falls",
+    "Compute-optimal stopping criteria for recursive self-evolution",
+    "Millisecond-latency hybrid RAG and CPU-backed adapters",
+    "Long-context and memory utilization get sustained attention"
+  ],
+  "ai-community": [
+    "Trust and verification of AI agents dominate Dev.to and Lobste.rs",
+    "Agents confidently report work they never did",
+    "Retry loops silently multiply cloud bills",
+    "Prompt-cache TTL economics and eval noise gain focus",
+    "Top Lobste.rs piece: 'The Grug Brained AI-Developer'",
+    "Guardrails push: typed call graphs, TLA+ specs, scoped perms"
+  ]
+}
