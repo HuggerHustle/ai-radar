@@ -1,0 +1,66 @@
+{
+  "ai-cli": [
+    "AI CLI tools enter stabilization-and-hardening phase",
+    "Claude Code has 10 hot issues, 68-comment top thread",
+    "No feature releases shipped across all six tracked CLIs",
+    "Permission-system bypasses and resource leaks dominate",
+    "Users build third-party quota pools and approval inboxes",
+    "Platform bets: Pi Windows, Rust OpenCode, Bun Qwen"
+  ],
+  "ai-agents": [
+    "OpenClaw sees 461 issues, 500 PRs, zero releases",
+    "P0/P1 SQLite corruption and crash loops top queue",
+    "Maintainer review bottleneck with many stuck labels",
+    "Regressions reported against builds 2026.12.21 and later",
+    "Long-running issues open since August await action",
+    "Healthy contribution flow but constrained review throughput"
+  ],
+  "ai-infra": [
+    "Ecosystem in correctness-and-control phase, not features",
+    "vLLM spec-decode plus DCP correctness regressions cluster",
+    "SGLang hit by three critical PP-collective bugs",
+    "llama.cpp ships 6+ builds b13833-b13844 with new arch",
+    "Ollama regresses on Vulkan, ROCm, and CUDA OOM",
+    "LiteLLM and Unsloth break on cost and tool-calling"
+  ],
+  "ai-trending": [
+    "Agent skills and harness ecosystem dominates trending",
+    "cursor/plugins tops charts with +2,574 stars today",
+    "agent-sprite-forge surges +2,326 stars in a day",
+    "affaan-m/ECC harness optimization hits 332k stars",
+    "RAG repos converge on context and token compression",
+    "Top non-agent repos: VoxCPM TTS and MinerU parser"
+  ],
+  "ai-hn": [
+    "Anthropic exfiltration disclosure hits 1,759 points",
+    "Claude Opus 5.6 sabotage claim sparks 1,365-point thread",
+    "Umber Finch device-scanning removal draws 661 points",
+    "Community trust in Anthropic visibly sours",
+    "Viral 'No Claude' license spreads among developers",
+    "LLM visual guide earns 734 points amid the drama"
+  ],
+  "ai-ph": [
+    "Agentic shift dominates: agents sign in, browse, act",
+    "Claude Saved Logins leads with 290 votes",
+    "NVIDIA NOCA open-source computer agent launches",
+    "Ten of 17 launches are open source today",
+    "Developer infrastructure cluster: frameworks and databases",
+    "Vertical AI rounds out infrastructure-heavy launch day"
+  ],
+  "ai-arxiv": [
+    "Papers push cheaper inference: speculation, quantization",
+    "Trustworthiness under adversarial conditions gains focus",
+    "Trojan workers in decentralized inference examined",
+    "'False witnesses' facts derail transformer reasoning",
+    "Robotics matures: self-improving surgical systems",
+    "Theory work: contact geometry, JEPA isotropy, bandits"
+  ],
+  "ai-community": [
+    "Agent safety and prompt injection dominate discussions",
+    "'Assume the prompt injection works' AWS agent guide",
+    "When should an AI agent ask? draws 26 comments",
+    "Evaluation skepticism: small config swings big results",
+    "MCP tooling matures with cost and permission posts",
+    "Lobste.rs top thread skeptical of LLM-driven dev"
+  ]
+}
