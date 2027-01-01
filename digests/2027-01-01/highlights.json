@@ -1,0 +1,66 @@
+{
+  "ai-cli": [
+    "Claude Code, Codex, Copilot all hit billing anomalies",
+    "Agent reliability regressions plague every major tool",
+    "Codex leads with richest third-party extension ecosystem",
+    "Extension contracts formalize across Gemini, OpenCode, Pi",
+    "No major releases; users stress-test production workflows",
+    "Governance and cost predictability become the frontier"
+  ],
+  "ai-agents": [
+    "OpenClaw: 500 issues and 500 PRs in 24 hours",
+    "Three OpenClaw releases fix message-loss on restart",
+    "P1 session-state and delivery bugs strain maintainers",
+    "v2026.12.25 makes completed answers survive Gateway restart",
+    "Active issues outnumber closed 301 to 199",
+    "Codex no longer resends already-delivered messages"
+  ],
+  "ai-infra": [
+    "llama.cpp ships v1.3.0; Unsloth v0.1.945-beta",
+    "KV-cache tiering is the dominant engineering battleground",
+    "vLLM slab allocator and snapshots battle cache offload",
+    "SGLang SM120 support broken today",
+    "Hardware enablement fragments across AMD, Ascend, GB300",
+    "Cost-map token accounting becomes a correctness concern"
+  ],
+  "ai-trending": [
+    "Skills ecosystems top trending: skills, ECC, agent-sprite-forge",
+    "Context/memory infra heats up: firecrawl, claude-mem, mem0",
+    "KeygraphHQ/shannon debuts as an AI pentester",
+    "nv-uefi-unlocker gains 1,774 stars in a day",
+    "ollama/ollama holds 192,068 stars",
+    "Developers build skill layers atop existing coding agents"
+  ],
+  "ai-hn": [
+    "Anthropic backlash dominates: Claude refuses Dario jokes",
+    "ChatGPT Desktop privacy claim draws highest comment volume",
+    "River-1-Base 2.66T open-weight model hits #1 with 573 points",
+    "Ask HN asks what explains Anthropic's unpopular decisions",
+    "Grok 5 scores 60 on Artificial Analysis index",
+    "Sentiment turns skeptical on labs, audits, and safety framing"
+  ],
+  "ai-ph": [
+    "Bloodmotion leads Product Hunt with 177 votes",
+    "Left on README audits coding agent treatment and spend",
+    "Agent observability cluster: workflou, Tesser, Outpost",
+    "Open source appears in roughly half of today's launches",
+    "AI USB Hub brings agent-native hardware",
+    "git-jukebox and Magic Middle Click keep the whimsy"
+  ],
+  "ai-arxiv": [
+    "Training-free KV-cache compression heads today's papers",
+    "Looped LMs can recover forgotten facts by varying loops",
+    "Lossless speculative decoding targets diffusion language models",
+    "AnthroVLA advances humanoid whole-body control",
+    "LLMs vouching for fabricated research tables raise alarm",
+    "Looped and recurrent architectures recur across submissions"
+  ],
+  "ai-community": [
+    "Agent follows malware instructions in new security disclosure",
+    "Audit of 3,692 agent-resolved review threads published",
+    "Claude Opus 5.6 lands on AWS Bedrock",
+    "Trading agents that double-charge highlight failure modes",
+    "TLA+ proofs proposed for agent correctness",
+    "Lobste.rs debates AI copyright and Claude's hidden tracking"
+  ]
+}
